@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-11-29T13:30:11.011724+00:00",
+      "updated_at": "2026-11-29T21:48:40.105078+00:00",
       "items": [
+        {
+          "title": "Leão XIV aos jovens: ajudem a Igreja a compreender as novas formas de solidão",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-visita-paroquial-missa-san-carlo-sezze-acilia-roma.html"
+        },
+        {
+          "title": "Cardeal Fernández e Pe. Ciotti apresentam o “diário” de Papa Francisco em Milão",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-11/diario-papa-francisco-cardeal-fernandez-tornielli-padre-ciotti.html"
+        },
         {
           "title": "No Advento, o pedido de Leão por \"passos concretos de pacificação\" onde há guerra",
           "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-apelos-angelus-inicio-advento-paz-ajuda-guerra-26.html"
-        },
-        {
-          "title": "Papa: com o Advento, parar e silenciar nos braços do Pai",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-angelus-29-novembro-2026-advento.html"
-        },
-        {
-          "title": "Papa visita paróquia romana de Acilia, onde os jovens são o motor da comunidade",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/papa-leao-xiv-visita-paroquial-san-carlo-sezze-roma-novembro-26.html"
         }
       ]
     },
