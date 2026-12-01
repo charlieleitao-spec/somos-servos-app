@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-11-30T15:38:59.166297+00:00",
+      "updated_at": "2026-12-01T06:58:30.565208+00:00",
       "items": [
+        {
+          "title": "Cabo Verde - “Sapatos Vermelhos”: exposição pública",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-11/cabo-verde-sapatos-vermelhos-exposicao-publica.html"
+        },
+        {
+          "title": "Dom Inácio Saúre exige fim imediato da matança de inocentes em Cabo Delgado",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-11/igreja-violencia-cabo-delgado-apelo-bispos-fim-imediato-matancas.html"
+        },
         {
           "title": "Inteligência Artificial: ponte ou obstáculo para o discernimento vocacional?",
           "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/inteligencia-artificial-ponte-obstaculo-discernimento.html"
-        },
-        {
-          "title": "Missão Dom Bosco relança campanha de Natal “Mantenha a Estrela a Brilhar”",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/missao-dom-bosco-relanca-campanha-natal-mantenha-estrela-brilhar.html"
-        },
-        {
-          "title": "Entrevista com padre brasileiro, membro da Comissão Teológica Internacional",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/tradicao.html"
         }
       ]
     },
