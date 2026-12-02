@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-01T06:58:30.565208+00:00",
+      "updated_at": "2026-12-02T05:53:12.065558+00:00",
       "items": [
         {
-          "title": "Cabo Verde - “Sapatos Vermelhos”: exposição pública",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-11/cabo-verde-sapatos-vermelhos-exposicao-publica.html"
+          "title": "Santa Sé na ONU: a paz não pode se basear na ameaça das armas nucleares",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santa-se-el-kassis-na-onu-tratado-proibicao-armas-nucleares.html"
         },
         {
-          "title": "Dom Inácio Saúre exige fim imediato da matança de inocentes em Cabo Delgado",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-11/igreja-violencia-cabo-delgado-apelo-bispos-fim-imediato-matancas.html"
+          "title": "Dom Esmeraldo Barreto é nomeado administrador apostólico de Ilhéus",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-esmeraldo-barreto-de-farias-e-nomeado-administrador-apostoli.html"
         },
         {
-          "title": "Inteligência Artificial: ponte ou obstáculo para o discernimento vocacional?",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/inteligencia-artificial-ponte-obstaculo-discernimento.html"
+          "title": "ONU denuncia política de confisco de imóveis nos territórios ucranianos ocupados",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/onu-denuncia-russia-confisco-propriedades-refugiados-ucranianos.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-11-27T19:30:19.965771+00:00",
+      "updated_at": "2026-12-02T05:53:11.739753+00:00",
       "items": [
         {
-          "title": "REPAM-Brasil participou de audiência pública no Senado sobre a educação superior católica na Amazônia",
-          "link": "https://www.cnbb.org.br/repam-brasil-participou-de-audiencia-publica-no-senado/"
+          "title": "Na Campanha para a Evangelização 2026 sua história também evangeliza e poderá ser compartilhada nas redes sociais da CNBB",
+          "link": "https://www.cnbb.org.br/na-campanha-para-a-evangelizacao-2026-sua-historia-tambem-evangeliza-e-poderao-ser-compartilhadas-nas-redes-sociais-da-cnbb/"
         },
         {
-          "title": "2º Encontro Nacional de Hospitais Católicos, promovido pela Comissão de Bioética da CNBB, está com inscrições abertas",
-          "link": "https://www.cnbb.org.br/comissao-bioetica-2o-encontro-hospitais-catolicos/"
+          "title": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível gratuitamente",
+          "link": "https://www.cnbb.org.br/e-book-com-reflexoes-do-14o-muticom/"
         },
         {
-          "title": "Reavivar a esperança",
-          "link": "https://www.cnbb.org.br/reavivar-a-esperanca-2/"
+          "title": "Campanha para a Evangelização convida fiéis a celebrar três grandes alegrias no Advento e no Natal",
+          "link": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-tres-grandes-alegrias/"
         }
       ]
     },
