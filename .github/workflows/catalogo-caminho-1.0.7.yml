@@ -1,0 +1,76 @@
+name: Atualizar catálogo do Caminho Servita 1.0.7
+on:
+  push:
+    branches: [work/catalogo-caminho-1.0.7]
+    paths: ['.github/workflows/catalogo-caminho-1.0.7.yml']
+permissions:
+  contents: read
+concurrency:
+  group: catalogo-caminho-servita-blogger
+  cancel-in-progress: false
+jobs:
+  catalogo:
+    if: github.repository == 'charlieleitao-spec/somos-servos-app'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Atualizar e reler a página no Blogger
+        env:
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN || secrets.BLOGGER_REFFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, urllib.parse, urllib.request
+          blog='7202450909909295362'
+          page='358023040426308985'
+          url='https://www.googleapis.com/blogger/v3/blogs/'+blog+'/pages/'+page
+          old='https://github.com/charlieleitao-spec/caminho-servita/releases/download/v1.0.5/Caminho-Servita-1.0.5-assinado.apk'
+          new='https://github.com/charlieleitao-spec/caminho-servita/releases/download/v1.0.7/Caminho-Servita-1.0.7-assinado.apk'
+          public='https://charlieleitao-spec.github.io/somos-servos-app/downloads/Caminho-Servita-1.0.4.apk'
+          def edit(content):
+              section=r'<section\b(?=[^>]*\baria-labelledby=["\']caminho-servita-app["\'])[^>]*>.*?</section>'
+              match=list(re.finditer(section,content,re.S|re.I))
+              assert len(match)==1,'Seção não identificada de forma inequívoca'
+              m=match[0]
+              part=m.group()
+              assert part.count(public)==1,'Download público não é o esperado'
+              if new in part:
+                  assert 'nova chave de assinatura' in part and 'antes de desinstalar' in part and old not in part and 'Instale sobre a versão anterior' not in part
+                  return content
+              paragraphs=[]
+              for test in [lambda p: old in p,lambda p: 'Instale sobre a versão anterior' in p,lambda p: '/releases/tag/v1.0.5' in p]:
+                  hits=[p.group() for p in re.finditer(r'<p\b[^>]*>.*?</p>',part,re.S|re.I) if test(p.group())]
+                  assert len(hits)==1,'Parágrafo original não identificado com segurança'
+                  paragraphs.append(hits[0])
+              repl=[
+                '<p><a href="'+new+'">Baixar Caminho Servita 1.0.7 (Android) &mdash; acesso autorizado</a>. O download exige acesso ao repositório privado do projeto.</p>',
+                '<p style="font-size: 14px; line-height: 1.5;">APK assinado, cerca de 1,1 MB. Android 6.0 ou superior. A versão 1.0.7 reúne 16 encontros em três percursos e simplifica o menu. O Caderno continua acessível pelos atalhos existentes. A abertura foi confirmada no Samsung Galaxy A56. Leituras externas precisam de conexão.</p>',
+                '<p><strong>Para migrar para a 1.0.7:</strong> esta versão usa uma nova chave de assinatura. Quem tem uma versão com a chave anterior deve exportar o Caderno e guardar o arquivo fora do aplicativo antes de desinstalar. Depois de instalar a 1.0.7, restaure a cópia pelo atalho do Caderno. Quem já usa a 1.0.7 não precisa reinstalar.</p>\n<p>Consulte as <a href="https://github.com/charlieleitao-spec/caminho-servita/releases/tag/v1.0.7" rel="noopener noreferrer" target="_blank">notas da versão 1.0.7 no GitHub</a>. Para quem não tem acesso ao repositório, o botão acima continua oferecendo a versão pública 1.0.4.</p>'
+              ]
+              for p,q in zip(paragraphs,repl): part=part.replace(p,q,1)
+              assert part.count(public)==1 and part.count(new)==1 and old not in part
+              return content[:m.start()]+part+content[m.end():]
+          if __name__=='__main__':
+              assert os.environ.get('BLOGGER_BLOG_ID','').strip() in ('',blog),'O ID configurado não corresponde ao blog'
+              form={k:os.environ[v].strip() for k,v in {'client_id':'BLOGGER_CLIENT_ID','client_secret':'BLOGGER_CLIENT_SECRET','refresh_token':'BLOGGER_REFRESH_TOKEN'}.items()}
+              assert all(form.values()),'Credencial aprovada não disponível'
+              form['grant_type']='refresh_token'
+              token=json.load(urllib.request.urlopen(urllib.request.Request('https://oauth2.googleapis.com/token',data=urllib.parse.urlencode(form).encode()),timeout=25))['access_token']
+              def req(method='GET',payload=None):
+                  headers={'Authorization':'Bearer '+token}
+                  if payload is not None: headers['Content-Type']='application/json; charset=UTF-8'
+                  return json.load(urllib.request.urlopen(urllib.request.Request(url,method=method,headers=headers,data=None if payload is None else json.dumps(payload).encode()),timeout=25))
+              a=req()
+              assert a['id']==page and a['blog']['id']==blog
+              assert urllib.parse.urlparse(a['url']).hostname=='somosservos.blogspot.com' and urllib.parse.urlparse(a['url']).path=='/p/aplicativos-servitas.html'
+              before=a['content']
+              after=edit(before)
+              if after!=before:
+                  assert req()['content']==before,'Página alterada em outra sessão; não sobrescrever'
+                  req('PATCH',{'content':after})
+              check=req()
+              assert check['title']==a['title'] and edit(check['content'])==check['content']
+              print('Página '+page+' gravada e relida; download público mantido; aviso de migração conferido.')
+          PY
