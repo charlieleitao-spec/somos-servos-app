@@ -1,0 +1,82 @@
+name: Atualizar catálogo Android de 4 de dezembro
+on:
+  push:
+    branches: [work/catalogo-apks-2026-12-04]
+    paths: ['.github/workflows/catalogo-apks-2026-12-04.yml']
+permissions:
+  contents: read
+concurrency:
+  group: catalogo-caminho-servita-blogger
+  cancel-in-progress: false
+jobs:
+  catalogo:
+    if: github.repository == 'charlieleitao-spec/somos-servos-app'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Atualizar somente três links e conferir o catálogo
+        env:
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN || secrets.BLOGGER_REFFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json,os,re,urllib.parse,urllib.request
+          blog='7202450909909295362'
+          page='358023040426308985'
+          url='https://www.googleapis.com/blogger/v3/blogs/'+blog+'/pages/'+page
+          root='https://github.com/charlieleitao-spec/'
+          changes=[
+          ('liturgia-osm/releases/download/v4.9.141/Liturgia-OSM-4.9.141.apk','liturgia-osm/releases/download/v4.9.143/Liturgia-OSM-4.9.143.apk','Baixar Liturgia OSM 4.9.141 (Android)','Baixar Liturgia OSM 4.9.143 (Android)'),
+          ('hoje-familia-servita/releases/download/android-v2.9.37/Familia-Servita-2.9.37.apk','hoje-familia-servita/releases/download/android-v2.9.38/Familia-Servita-2.9.38.apk','Baixar Família Servita 2.9.37 (Android)','Baixar Família Servita 2.9.38 (Android)'),
+          ('somos-servos-app/releases/download/v1.0.7/Somos-Servos-1_0_7.apk','somos-servos-app/releases/download/v1.0.8/Somos-Servos-1_0_8.apk','Baixar para Android','Baixar Somos Servos 1.0.8 (Android)')]
+          old_text='Versão 1.0.7. A leitura das publicações requer internet.'
+          new_text='É preciso internet para abrir um artigo novo. No aplicativo, guarde o artigo enquanto estiver conectado para lê-lo depois sem internet.'
+          order='Instale primeiro o Liturgia OSM (4.9.143 ou posterior), depois a Família Servita.'
+          hint='<p><strong>'+order+'</strong> Na Família Servita, toque em <strong>Abrir no Liturgia OSM</strong> para ver a celebração selecionada. As fichas que já estão no Liturgia OSM também abrem sem internet.</p>'
+          def edit(content):
+              old_counts=[content.count(root+a) for a,_,_,_ in changes]
+              new_counts=[content.count(root+b) for _,b,_,_ in changes]
+              if old_counts==[0,0,0] and new_counts==[1,1,1]:
+                  assert order in content and new_text in content
+                  return content
+              assert old_counts==[1,1,1] and new_counts==[0,0,0], 'O catálogo mudou; revisar sem sobrescrever'
+              for old,new,old_label,new_label in changes:
+                  expr=r'(<a\b(?=[^>]*\bhref=["\']'+re.escape(root+old)+r'["\'])[^>]*>)(.*?)(</a>)'
+                  anchors=list(re.finditer(expr,content,re.S|re.I))
+                  assert len(anchors)==1 and anchors[0][2].strip()==old_label, 'Rótulo ou botão não corresponde ao esperado'
+                  m=anchors[0]
+                  content=content[:m.start()]+m[1].replace(root+old,root+new)+m[2].replace(old_label,new_label)+m[3]+content[m.end():]
+              assert content.count(old_text)==1 and order not in content
+              family=re.escape(root+changes[1][1])
+              p=list(re.finditer(r'<a\b(?=[^>]*\bhref=["\']'+family+r'["\'])[^>]*>.*?</a>',content,re.S|re.I))
+              assert len(p)==1,'Botão da Família não encontrado'
+              content=content[:p[0].end()]+'\n'+hint+content[p[0].end():]
+              return content.replace(old_text,new_text,1)
+          if __name__=='__main__':
+              assert os.environ.get('BLOGGER_BLOG_ID','').strip() in ('',blog)
+              form={key:os.environ['BLOGGER_'+key.upper()].strip() for key in ('client_id','client_secret','refresh_token')}
+              assert all(form.values()),'Credencial indisponível'
+              form['grant_type']='refresh_token'
+              token=json.load(urllib.request.urlopen(urllib.request.Request('https://oauth2.googleapis.com/token',data=urllib.parse.urlencode(form).encode()),timeout=25))['access_token']
+              def req(method='GET',payload=None):
+                  headers={'Authorization':'Bearer '+token}
+                  if payload is not None: headers['Content-Type']='application/json; charset=UTF-8'
+                  return json.load(urllib.request.urlopen(urllib.request.Request(url,method=method,headers=headers,data=None if payload is None else json.dumps(payload).encode()),timeout=25))
+              a=req()
+              assert a['id']==page and a['blog']['id']==blog and urllib.parse.urlparse(a['url']).hostname=='somosservos.blogspot.com' and urllib.parse.urlparse(a['url']).path=='/p/aplicativos-servitas.html'
+              before=a['content']
+              after=edit(before)
+              if after!=before:
+                  assert req()['content']==before,'Edição concorrente detectada'
+                  req('PATCH',{'content':after})
+              read=req()
+              assert read['title']==a['title'] and edit(read['content'])==read['content']
+              def caminho(html):
+                  m=re.search(r'<section\b(?=[^>]*aria-labelledby=["\']caminho-servita-app["\'])[^>]*>.*?</section>',html,re.S|re.I)
+                  assert m
+                  return m.group()
+              assert caminho(before)==caminho(read['content']), 'A seção Caminho Servita não foi preservada'
+              print('Página '+page+' gravada e relida; três APKs e instruções confirmados. Caminho Servita intacto.')
+          PY
