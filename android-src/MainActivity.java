@@ -1,5 +1,6 @@
 package br.com.somosservos.app;
 
+import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -35,7 +36,9 @@ import com.getcapacitor.BridgeActivity;
 import com.getcapacitor.BridgeWebViewClient;
 import java.io.ByteArrayInputStream;
 import java.text.DateFormat;
+import java.util.ArrayList;
 import java.util.Date;
+import java.util.regex.Pattern;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -44,6 +47,19 @@ public class MainActivity extends BridgeActivity {
     private static final String HOST = "somosservos.blogspot.com";
     private static final String BLOG = "https://" + HOST;
     private static final String TODAY = BLOG + "/p/hoje.html?m=1";
+    private static final Pattern ARTICLE_PATH = Pattern.compile("/[0-9]{4}/[0-9]{2}/[^/]+[.]html");
+    private static final int MAX_SAVED_ARTICLES = 25;
+    private static final int MAX_ARTICLE_LENGTH = 100000;
+    private static final String READ_ARTICLE = """
+        (() => {
+          const body = document.querySelector('#Blog1 .post-body.entry-content');
+          const title = body?.closest('.post')?.querySelector('.post-title.entry-title');
+          const text = body?.innerText.trim();
+          return title?.innerText.trim() && text
+            ? [location.pathname, title.innerText.trim(), text]
+            : null;
+        })()
+        """;
     private static final String[] LABELS = {"Hoje", "Posts", "Boletim", "Aplicativos"};
     private static final String[] PAGES = {
         TODAY, BLOG + "/?m=1", BLOG + "/p/boletim.html?m=1",
@@ -83,6 +99,7 @@ public class MainActivity extends BridgeActivity {
     private Button share;
     private final Button[] tabs = new Button[LABELS.length];
     private SharedPreferences cache;
+    private SharedPreferences savedArticles;
     private String failedUrl;
     private boolean showingLocal;
     private String openedDate;
@@ -93,6 +110,7 @@ public class MainActivity extends BridgeActivity {
         if (getBridge() == null) return;
 
         cache = getSharedPreferences("hoje-offline", MODE_PRIVATE);
+        savedArticles = getSharedPreferences("artigos-offline", MODE_PRIVATE);
         local = getBridge().getWebView();
         setUpLayout();
         setUpLocalView();
@@ -164,6 +182,7 @@ public class MainActivity extends BridgeActivity {
         panel.addView(button("Tentar de novo", () -> {
             if (failedUrl != null) openPage(failedUrl);
         }));
+        panel.addView(button("Artigos salvos", this::showSavedArticles));
         offlineMessage = new TextView(this);
         offlineMessage.setTextSize(17);
         offlineMessage.setTextColor(Color.rgb(38, 34, 35));
@@ -388,6 +407,16 @@ public class MainActivity extends BridgeActivity {
 
     private void showOptions(View anchor) {
         PopupMenu menu = new PopupMenu(this, anchor);
+        if (share.isEnabled() && articlePath(blog.getUrl()) != null) {
+            menu.getMenu().add("Guardar para ler offline").setOnMenuItemClickListener(item -> {
+                saveArticle();
+                return true;
+            });
+        }
+        menu.getMenu().add("Artigos salvos").setOnMenuItemClickListener(item -> {
+            showSavedArticles();
+            return true;
+        });
         menu.getMenu().add("Lembrete diário às 7h").setOnMenuItemClickListener(item -> {
             showLocal("android-shell.html");
             return true;
@@ -488,6 +517,94 @@ public class MainActivity extends BridgeActivity {
                 // Preserva a última celebração salva se a estrutura da página mudar.
             }
         });
+    }
+
+    private static String articlePath(String url) {
+        if (url == null) return null;
+        Uri uri = Uri.parse(url);
+        String path = uri.getEncodedPath();
+        return isBlog(uri) && path != null && ARTICLE_PATH.matcher(path).matches() ? path : null;
+    }
+
+    private void saveArticle() {
+        String page = blog.getUrl();
+        String path = articlePath(page);
+        if (!share.isEnabled() || path == null) return;
+        blog.evaluateJavascript(READ_ARTICLE, result -> {
+            if (isFinishing() || isDestroyed() || !share.isEnabled() || !page.equals(blog.getUrl())) return;
+            try {
+                JSONArray article = new JSONArray(result);
+                if (!path.equals(article.getString(0))) return;
+                String title = article.getString(1);
+                String text = article.getString(2);
+                if (title.isEmpty() || text.isEmpty()) throw new JSONException("Artigo vazio");
+                if (title.length() > 1000 || text.length() > MAX_ARTICLE_LENGTH) {
+                    articleNotice("Este artigo é longo demais para guardar.");
+                    return;
+                }
+                String key = BLOG + path;
+                if (!savedArticles.contains(key) && savedArticles.getAll().size() >= MAX_SAVED_ARTICLES) {
+                    articleNotice("Limite de 25 artigos. Remova um artigo salvo para guardar outro.");
+                    return;
+                }
+                savedArticles.edit().putString(key, new JSONArray().put(title).put(text).toString()).apply();
+                articleNotice("Texto guardado para leitura offline.");
+            } catch (JSONException ignored) {
+                articleNotice("O texto do artigo não está disponível para guardar.");
+            }
+        });
+    }
+
+    private void articleNotice(String message) {
+        Toast.makeText(this, message, Toast.LENGTH_LONG).show();
+    }
+
+    private void showSavedArticles() {
+        record SavedArticle(String url, String title, String text) {}
+        var articles = new ArrayList<SavedArticle>();
+        savedArticles.getAll().forEach((url, value) -> {
+            if (articlePath(url) == null || !(value instanceof String stored)) return;
+            try {
+                var article = new JSONArray(stored);
+                articles.add(new SavedArticle(url, article.getString(0), article.getString(1)));
+            } catch (JSONException ignored) {
+                // Uma entrada ilegível não impede a leitura dos demais artigos.
+            }
+        });
+        var dialog = new AlertDialog.Builder(this).setTitle("Artigos salvos");
+        if (articles.isEmpty()) {
+            dialog.setMessage("Abra um artigo e escolha “Guardar para ler offline” no menu Opções.");
+        } else {
+            articles.sort((first, second) -> first.title().compareToIgnoreCase(second.title()));
+            String[] titles = articles.stream().map(SavedArticle::title).toArray(String[]::new);
+            dialog.setItems(titles, (list, index) -> {
+                var article = articles.get(index);
+                readSavedArticle(article.url(), article.title(), article.text());
+            });
+        }
+        dialog.setNegativeButton("Fechar", null).show();
+    }
+
+    private void readSavedArticle(String url, String title, String article) {
+        TextView text = new TextView(this);
+        text.setPadding(dp(22), dp(8), dp(22), dp(16));
+        text.setTextSize(17);
+        text.setLineSpacing(dp(4), 1f);
+        text.setTextIsSelectable(true);
+        text.setText(article);
+        ScrollView reader = new ScrollView(this);
+        reader.addView(text);
+        new AlertDialog.Builder(this).setTitle(title).setView(reader)
+                .setPositiveButton("Artigos salvos", (dialog, which) -> showSavedArticles())
+                .setNeutralButton("Remover", (dialog, which) -> new AlertDialog.Builder(this)
+                        .setMessage("Remover este artigo dos salvos?")
+                        .setPositiveButton("Remover", (confirm, button) -> {
+                            savedArticles.edit().remove(url).apply();
+                            showSavedArticles();
+                        })
+                        .setNegativeButton("Cancelar", (confirm, button) -> readSavedArticle(url, title, article))
+                        .show())
+                .show();
     }
 
     private void showOffline(String url) {
