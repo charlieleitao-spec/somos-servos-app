@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-03T07:43:08.236834+00:00",
+      "updated_at": "2026-12-04T06:51:40.886294+00:00",
       "items": [
         {
-          "title": "Cultura da Vida: a encarnação de Cristo e a dignidade da vida humana",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-evangelium-vitae-bento-xiv-encarnacao-advento-jesus.html"
+          "title": "Pontifícia Academia de Teologia, apelo aos governos para regulamentar a Internet",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pontificia-academia-teologia-pede-regras-regulamentar-internet.html"
         },
         {
-          "title": "Nampula lança nova Carta Pastoral e reforça apelo à autossustentabilidade da Igreja",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-mocambique-bispo-autossustentabilidade-bispos-pertenca.html"
+          "title": "Já está disponível a revista em português de dezembro do L'Osservatore Romano",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/revista-em-portugues-dezembro-l-osservatore-romano-2026.html"
         },
         {
-          "title": "Moçambique. Inhambane abre novo ano litúrgico com ordenação de dois sacerdotes",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-vocacoes-ordenacao-sacerdotal-nuncio-bispo.html"
+          "title": "Imaculada Conceição: homenagem no dia 8 de dezembro com o Papa Leão XIV",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/imaculada-conceicao-homenagem-papa-leao-xiv-praca-espanha-roma.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-03T07:43:03.754648+00:00",
+      "updated_at": "2026-12-04T06:51:39.304634+00:00",
       "items": [
         {
-          "title": "Missão Belém apresenta à CNBB trabalho de acolhimento e evangelização da população em situação de rua",
-          "link": "https://www.cnbb.org.br/missao-belem-apresenta-a-cnbb-trabalho-de-acolhimento-e-evangelizacao-da-populacao-em-situacao-de-rua/"
+          "title": "Bispos do Regional Nordeste 4 divulgam orientações sobre uso de vestes litúrgicas",
+          "link": "https://www.cnbb.org.br/ne-4-orientacoes-sobre-uso-de-vestes-liturgicas/"
         },
         {
-          "title": "Diocese de Marília: da memória agradecida à renovação missionária",
-          "link": "https://www.cnbb.org.br/diocese-de-marilia-da-memoria-agradecida-a-renovacao-missionaria/"
+          "title": "CNBB Nordeste 2 capacita mais de 150 agentes de pastoral e lideranças para multiplicar a Campanha da Fraternidade 2027",
+          "link": "https://www.cnbb.org.br/cf-2027-cnbb-nordeste-2-capacita-agentes-campanha-da-fraternidade-2027/"
         },
         {
-          "title": "Advento: por uma alegria silenciosa, oblativa e gratuita",
-          "link": "https://www.cnbb.org.br/advento-por-uma-alegria-silenciosa-oblativa-e-gratuita/"
+          "title": "CNBB retoma estudo sobre os ministérios de leitor e acólito para leigos e leigas",
+          "link": "https://www.cnbb.org.br/estudo-ministerios-leitor-e-acolito-para-leigos-e-leigas/"
         }
       ]
     },
@@ -45,19 +45,19 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-11-27T19:30:19.424966+00:00",
+      "updated_at": "2026-12-04T06:51:38.931441+00:00",
       "items": [
+        {
+          "title": "Equipe técnica da Revista Convergência se reúne para alinhamento editorial e aperfeiçoamento dos processos de produção",
+          "link": "https://crbnacional.org.br/equipe-tecnica-da-revista-convergencia-se-reune-para-alinhamento-editorial-e-aperfeicoamento-dos-processos-de-producao/"
+        },
+        {
+          "title": "CRB Nacional e CNBB discutem ações conjuntas para fortalecer políticas de proteção na Igreja",
+          "link": "https://crbnacional.org.br/crb-nacional-e-cnbb-discutem-acoes-conjuntas-para-fortalecer-politicas-de-protecao-na-igreja/"
+        },
         {
           "title": "CRB Nacional avalia ações de 2026 e define prioridades institucionais para 2027",
           "link": "https://crbnacional.org.br/crb-nacional-avalia-acoes-de-2026-e-define-prioridades-institucionais-para-2027/"
-        },
-        {
-          "title": "CRB Nacional e Sociedade de São Vicente de Paulo dialogam sobre parceria institucional",
-          "link": "https://crbnacional.org.br/crb-nacional-e-sociedade-de-sao-vicente-de-paulo-dialogam-sobre-parceria-institucional/"
-        },
-        {
-          "title": "Lideranças da vida monástica se reúnem em Brasília para preparar encontro nacional de 2027",
-          "link": "https://crbnacional.org.br/liderancas-da-vida-monastica-se-reunem-em-brasilia-para-preparar-encontro-nacional-de-2027/"
         }
       ]
     }
