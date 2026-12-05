@@ -5,8 +5,12 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-04T17:05:36.702769+00:00",
+      "updated_at": "2026-12-05T01:03:00.433596+00:00",
       "items": [
+        {
+          "title": "Cárceres, simpósio da Caritas de Roma: da cultura da rejeição à cultura do cuidado",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/simposio-pastoral-carceraria-caritas-diocese-de-roma-pe-bonaiuto.html"
+        },
         {
           "title": "Emergência climática na Faixa de Gaza coloca 2 milhões de pessoas deslocadas em risco",
           "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-emergencia-humanitaria-onu-chuvas-intensas-deslocados-risco.html"
@@ -14,10 +18,6 @@
         {
           "title": "O empresário argentino Enrique Shaw, será beatificado em abril de 2027",
           "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/empresario-argentino-enrique-shaw-beatificado-abril.html"
-        },
-        {
-          "title": "Armas nucleares: assinada declaração inter-religiosa para “escolher a vida”",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/hiroshima-cem-anos-depois-ultima-bomba.html"
         }
       ]
     },
