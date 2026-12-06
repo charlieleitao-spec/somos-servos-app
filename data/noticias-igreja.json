@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-05T20:39:11.307829+00:00",
+      "updated_at": "2026-12-06T13:38:50.066523+00:00",
       "items": [
         {
-          "title": "O Papa: a beleza não faz classificações, se oferece a todos na mesma medida",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-pobres-beleza-oferece-todos-verbo-encarnado.html"
+          "title": "Papa: nenhuma razão justifica violência ou agressão contra a população civil",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-apelo-angelus-guerra-ucrania-chuvas-palestinos-gaza.html"
         },
         {
-          "title": "Em Taubaté, Casa de Saúde Nossa Senhora dos Raros inaugura nova unidade",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/taubate-casa-saude-nossa-senhora-raros-inaugura-nova-unidade.html"
+          "title": "A Santa Sé na OEA: liberdade religiosa, fundamento da democracia",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santa-se-oea-liberdade-religiosa-fundamento-democracia.html"
         },
         {
-          "title": "O Papa: o encontro com os mais necessitados, uma forma concreta de viver o Natal",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html"
+          "title": "Leão XIV: o Advento nos recorda que somos desejo, expectativa, esperança",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-advento-desejo-expectativa-esperanca-jesus.html"
         }
       ]
     },
@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-04T17:05:33.193515+00:00",
+      "updated_at": "2026-12-06T13:38:49.989345+00:00",
       "items": [
+        {
+          "title": "Faleceu dom Xavier Gilles, bispo emérito de Viana (MA)",
+          "link": "https://www.cnbb.org.br/faleceu-dom-xavier-gilles-bispo-emerito-de-viana-ma/"
+        },
         {
           "title": "O tempo de preparação ao Natal e a visão de Maria em Tertuliano e em Orígenes",
           "link": "https://www.cnbb.org.br/o-tempo-de-preparacao-ao-natal-e-a-visao-de-maria-em-tertuliano-e-em-origenes/"
@@ -34,10 +38,6 @@
         {
           "title": "Secretaria Geral do Sínodo comunica novas datas para a Assembleia Eclesial: de 24 de janeiro a 4 de fevereiro de 2029",
           "link": "https://www.cnbb.org.br/secretaria-geral-do-sinodo-comunica-novas-datas-para-a-assembleia-eclesial-de-24-de-janeiro-a-4-de-fevereiro-de-2029/"
-        },
-        {
-          "title": "Pedras vivas de fé e esperança: a alegria de reabrir a Casa da Mãe",
-          "link": "https://www.cnbb.org.br/pedras-vivas-de-fe-e-esperanca-a-alegria-de-reabrir-a-casa-da-mae/"
         }
       ]
     },
