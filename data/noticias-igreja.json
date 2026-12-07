@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-06T21:56:02.983398+00:00",
+      "updated_at": "2026-12-07T15:37:08.294277+00:00",
       "items": [
         {
-          "title": "Núncio Apostólico no Peru: agradeço ao Papa por sua proximidade",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/entrevista-nuncio-peru-viagem-papa-leao-xiv.html"
+          "title": "Leão XIV na Eslovênia: bispos destacam defesa da vida, diálogo e reconciliação",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/eslovenia-bispos-celebram-confirmacao-visita-leao-xiv-maio-2027.html"
         },
         {
-          "title": "Leão em Santo Elói entre os que transformam desertos em aldeias",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-visita-pastoral-paroquia-santo-eloi-roma.html"
+          "title": "Cabo Verde: Ilha de São Nicolau festeja seu padroeiro",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-igreja-padroeiro-sao-nicolau-justica-servico-mulheres.html"
         },
         {
-          "title": "O Papa: caminhar juntos para fazer florescer os desertos da cidade",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-santo-eloi-paroquia-advento-roma-periferia-desertos-cidade.html"
+          "title": "Na Solenidade da Imaculada Conceição, inauguração dos 100 presépios",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mostra-cem-presepios-vaticano-imaculada-inauguracao.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-06T13:38:49.989345+00:00",
+      "updated_at": "2026-12-07T15:37:08.071469+00:00",
       "items": [
         {
-          "title": "Faleceu dom Xavier Gilles, bispo emérito de Viana (MA)",
-          "link": "https://www.cnbb.org.br/faleceu-dom-xavier-gilles-bispo-emerito-de-viana-ma/"
+          "title": "Serviço de Animação Vocacional do Brasil (SAV-Brasil) lança refrão orante para a celebração do Mês Vocacional 2027",
+          "link": "https://www.cnbb.org.br/servico-de-animacao-vocacional-do-brasil-sav-brasil-lanca-refrao-orante-para-a-celebracao-do-mes-vocacional-2027/"
         },
         {
-          "title": "O tempo de preparação ao Natal e a visão de Maria em Tertuliano e em Orígenes",
-          "link": "https://www.cnbb.org.br/o-tempo-de-preparacao-ao-natal-e-a-visao-de-maria-em-tertuliano-e-em-origenes/"
+          "title": "Direitos Humanos: construindo a humanidade juntos",
+          "link": "https://www.cnbb.org.br/direitos-humanos-construindo-a-humanidade-juntos/"
         },
         {
-          "title": "Secretaria Geral do Sínodo comunica novas datas para a Assembleia Eclesial: de 24 de janeiro a 4 de fevereiro de 2029",
-          "link": "https://www.cnbb.org.br/secretaria-geral-do-sinodo-comunica-novas-datas-para-a-assembleia-eclesial-de-24-de-janeiro-a-4-de-fevereiro-de-2029/"
+          "title": "Solenidade da Imaculada Conceição da Bem-Aventurada Virgem Maria",
+          "link": "https://www.cnbb.org.br/solenidade-da-imaculada-conceicao-da-bem-aventurada-virgem-maria/"
         }
       ]
     },
@@ -45,8 +45,12 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-04T06:51:38.931441+00:00",
+      "updated_at": "2026-12-07T15:37:07.752162+00:00",
       "items": [
+        {
+          "title": "CRB Nacional e CCM promovem primeira Atualização Missionária online para Consagradas e Consagrados",
+          "link": "https://crbnacional.org.br/crb-nacional-e-ccm-promovem-primeira-atualizacao-missionaria-online-para-consagradas-e-consagrados/"
+        },
         {
           "title": "Equipe técnica da Revista Convergência se reúne para alinhamento editorial e aperfeiçoamento dos processos de produção",
           "link": "https://crbnacional.org.br/equipe-tecnica-da-revista-convergencia-se-reune-para-alinhamento-editorial-e-aperfeicoamento-dos-processos-de-producao/"
@@ -54,10 +58,6 @@
         {
           "title": "CRB Nacional e CNBB discutem ações conjuntas para fortalecer políticas de proteção na Igreja",
           "link": "https://crbnacional.org.br/crb-nacional-e-cnbb-discutem-acoes-conjuntas-para-fortalecer-politicas-de-protecao-na-igreja/"
-        },
-        {
-          "title": "CRB Nacional avalia ações de 2026 e define prioridades institucionais para 2027",
-          "link": "https://crbnacional.org.br/crb-nacional-avalia-acoes-de-2026-e-define-prioridades-institucionais-para-2027/"
         }
       ]
     }
