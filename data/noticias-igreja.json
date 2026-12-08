@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-08T05:07:26.317166+00:00",
+      "updated_at": "2026-12-08T18:41:53.602665+00:00",
       "items": [
         {
-          "title": "Inaugurados o Presépio e a iluminação da árvore de Natal na Praça São Pedro",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/praca-sao-pedro-inauguracao-presepio-iluminacao-arvore-natal.html"
+          "title": "Papa visita a 9ª Mostra Internacional 100 Presépios no Vaticano",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-visita-9-mostra-internacional-100-presepios-vaticano.html"
         },
         {
-          "title": "Cabo Verde: Faleceu P. Ferreira de Campos, “Padre Santo e pai dos pobres”",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-morte-padre-campos-dedicacao-pobres-criancas.html"
+          "title": "A súplica de Leão XIV pelos povos que sofrem devido a guerras, fome e pobreza",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-praca-espanha-homenagem-imaculada-conceicao.html"
         },
         {
-          "title": "Irmã Smerilli aos bispos da Cerna: que a Igreja seja semente no deserto e acolhida",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mauritania-irma-smerilli-bispos-africa-norte-assembleia.html"
+          "title": "Gaza, padre Romanelli: a água suja destrói tudo, a emergência agora é dupla",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/gaza-padre-romanelli-agua-suja-destroi-tudo-emergencia.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-07T15:37:08.071469+00:00",
+      "updated_at": "2026-12-08T18:41:53.266800+00:00",
       "items": [
         {
-          "title": "Serviço de Animação Vocacional do Brasil (SAV-Brasil) lança refrão orante para a celebração do Mês Vocacional 2027",
-          "link": "https://www.cnbb.org.br/servico-de-animacao-vocacional-do-brasil-sav-brasil-lanca-refrao-orante-para-a-celebracao-do-mes-vocacional-2027/"
+          "title": "Campanha para a Evangelização: cinco motivos para participar da coleta dos dias 12 e 13 de dezembro",
+          "link": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/"
         },
         {
-          "title": "Direitos Humanos: construindo a humanidade juntos",
-          "link": "https://www.cnbb.org.br/direitos-humanos-construindo-a-humanidade-juntos/"
+          "title": "Maria, cheia de graça, nos chama à santidade!",
+          "link": "https://www.cnbb.org.br/maria-cheia-de-graca-nos-chama-a-santidade/"
         },
         {
-          "title": "Solenidade da Imaculada Conceição da Bem-Aventurada Virgem Maria",
-          "link": "https://www.cnbb.org.br/solenidade-da-imaculada-conceicao-da-bem-aventurada-virgem-maria/"
+          "title": "O fruto maduro da fidelidade divina, convite à esperança",
+          "link": "https://www.cnbb.org.br/o-fruto-maduro-da-fidelidade-divina-convite-a-esperanca/"
         }
       ]
     },
@@ -45,8 +45,12 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-08T05:07:21.620077+00:00",
+      "updated_at": "2026-12-08T18:41:53.061471+00:00",
       "items": [
+        {
+          "title": "CRB Nacional manifesta repúdio às queimadas e à devastação da Amazônia",
+          "link": "https://crbnacional.org.br/crb-nacional-manifesta-repudio-as-queimadas-e-a-devastacao-da-amazonia/"
+        },
         {
           "title": "Presidente da Conferência dos Religiosos do Brasil visita dicastérios do Vaticano e fortalece diálogo com a Santa Sé",
           "link": "https://crbnacional.org.br/presidente-da-conferencia-dos-religiosos-do-brasil-visita-dicasterios-do-vaticano-e-fortalece-dialogo-com-a-santa-se/"
@@ -54,10 +58,6 @@
         {
           "title": "CRB Nacional e CCM promovem primeira Atualização Missionária online para Consagradas e Consagrados",
           "link": "https://crbnacional.org.br/crb-nacional-e-ccm-promovem-primeira-atualizacao-missionaria-online-para-consagradas-e-consagrados/"
-        },
-        {
-          "title": "Equipe técnica da Revista Convergência se reúne para alinhamento editorial e aperfeiçoamento dos processos de produção",
-          "link": "https://crbnacional.org.br/equipe-tecnica-da-revista-convergencia-se-reune-para-alinhamento-editorial-e-aperfeicoamento-dos-processos-de-producao/"
         }
       ]
     }
