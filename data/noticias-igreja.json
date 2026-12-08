@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-07T15:37:08.294277+00:00",
+      "updated_at": "2026-12-08T05:07:26.317166+00:00",
       "items": [
         {
-          "title": "Leão XIV na Eslovênia: bispos destacam defesa da vida, diálogo e reconciliação",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/eslovenia-bispos-celebram-confirmacao-visita-leao-xiv-maio-2027.html"
+          "title": "Inaugurados o Presépio e a iluminação da árvore de Natal na Praça São Pedro",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/praca-sao-pedro-inauguracao-presepio-iluminacao-arvore-natal.html"
         },
         {
-          "title": "Cabo Verde: Ilha de São Nicolau festeja seu padroeiro",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-igreja-padroeiro-sao-nicolau-justica-servico-mulheres.html"
+          "title": "Cabo Verde: Faleceu P. Ferreira de Campos, “Padre Santo e pai dos pobres”",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-morte-padre-campos-dedicacao-pobres-criancas.html"
         },
         {
-          "title": "Na Solenidade da Imaculada Conceição, inauguração dos 100 presépios",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mostra-cem-presepios-vaticano-imaculada-inauguracao.html"
+          "title": "Irmã Smerilli aos bispos da Cerna: que a Igreja seja semente no deserto e acolhida",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mauritania-irma-smerilli-bispos-africa-norte-assembleia.html"
         }
       ]
     },
@@ -45,8 +45,12 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-07T15:37:07.752162+00:00",
+      "updated_at": "2026-12-08T05:07:21.620077+00:00",
       "items": [
+        {
+          "title": "Presidente da Conferência dos Religiosos do Brasil visita dicastérios do Vaticano e fortalece diálogo com a Santa Sé",
+          "link": "https://crbnacional.org.br/presidente-da-conferencia-dos-religiosos-do-brasil-visita-dicasterios-do-vaticano-e-fortalece-dialogo-com-a-santa-se/"
+        },
         {
           "title": "CRB Nacional e CCM promovem primeira Atualização Missionária online para Consagradas e Consagrados",
           "link": "https://crbnacional.org.br/crb-nacional-e-ccm-promovem-primeira-atualizacao-missionaria-online-para-consagradas-e-consagrados/"
@@ -54,10 +58,6 @@
         {
           "title": "Equipe técnica da Revista Convergência se reúne para alinhamento editorial e aperfeiçoamento dos processos de produção",
           "link": "https://crbnacional.org.br/equipe-tecnica-da-revista-convergencia-se-reune-para-alinhamento-editorial-e-aperfeicoamento-dos-processos-de-producao/"
-        },
-        {
-          "title": "CRB Nacional e CNBB discutem ações conjuntas para fortalecer políticas de proteção na Igreja",
-          "link": "https://crbnacional.org.br/crb-nacional-e-cnbb-discutem-acoes-conjuntas-para-fortalecer-politicas-de-protecao-na-igreja/"
         }
       ]
     }
