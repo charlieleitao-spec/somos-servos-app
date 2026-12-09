@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-08T18:41:53.602665+00:00",
+      "updated_at": "2026-12-09T21:16:03.719645+00:00",
       "items": [
         {
-          "title": "Papa visita a 9ª Mostra Internacional 100 Presépios no Vaticano",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-visita-9-mostra-internacional-100-presepios-vaticano.html"
+          "title": "Peru: Igreja faz apelo por solidariedade às vítimas das inundações",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/peru-apelo-cardeal-castillo-igreja-vitimas-inundacoes-caritas.html"
         },
         {
-          "title": "A súplica de Leão XIV pelos povos que sofrem devido a guerras, fome e pobreza",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-praca-espanha-homenagem-imaculada-conceicao.html"
+          "title": "Papa Leão: a migração \"não se trata de estatísticas, mas de indivíduos e suas famílias\"",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-migracao-nao-estatisticas-individuos-familias.html"
         },
         {
-          "title": "Gaza, padre Romanelli: a água suja destrói tudo, a emergência agora é dupla",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/gaza-padre-romanelli-agua-suja-destroi-tudo-emergencia.html"
+          "title": "Parolin: a força da Europa reside em seus princípios de democracia e solidariedade",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-parolin-eleicoes-europa-paz-direito-forca-lumsa.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-09T04:51:29.404452+00:00",
+      "updated_at": "2026-12-09T21:16:03.098651+00:00",
       "items": [
         {
-          "title": "A gratidão de dom Jaime a dom Odilo Scherer pela intuição de criar a Edições CNBB",
-          "link": "https://www.cnbb.org.br/gratidao-a-dom-odilo-scherer-criacao-edicoes-cnbb/"
+          "title": "3º Domingo do Advento",
+          "link": "https://www.cnbb.org.br/3o-domingo-do-advento-7/"
         },
         {
-          "title": "Campanha para a Evangelização: cinco motivos para participar da coleta dos dias 12 e 13 de dezembro",
-          "link": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/"
+          "title": "A alegria do testemunho, a mística da consolação e a luz no deserto",
+          "link": "https://www.cnbb.org.br/a-alegria-do-testemunho-a-mistica-da-consolacao-e-a-luz-no-deserto/"
         },
         {
-          "title": "Maria, cheia de graça, nos chama à santidade!",
-          "link": "https://www.cnbb.org.br/maria-cheia-de-graca-nos-chama-a-santidade/"
+          "title": "A alegria que nasce da Luz do Senhor",
+          "link": "https://www.cnbb.org.br/a-alegria-que-nasce-da-luz-do-senhor/"
         }
       ]
     },
@@ -45,8 +45,12 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-08T18:41:53.061471+00:00",
+      "updated_at": "2026-12-09T21:16:02.932384+00:00",
       "items": [
+        {
+          "title": "CRB Nacional participa de encontro internacional sobre prevenção de abusos na Vida Consagrada, em Roma",
+          "link": "https://crbnacional.org.br/crb-nacional-participa-da-abertura-do-ii-encontro-internacional-sobre-a-prevencao-dos-abusos-na-vida-consagrada-em-roma/"
+        },
         {
           "title": "CRB Nacional manifesta repúdio às queimadas e à devastação da Amazônia",
           "link": "https://crbnacional.org.br/crb-nacional-manifesta-repudio-as-queimadas-e-a-devastacao-da-amazonia/"
@@ -54,10 +58,6 @@
         {
           "title": "Presidente da Conferência dos Religiosos do Brasil visita dicastérios do Vaticano e fortalece diálogo com a Santa Sé",
           "link": "https://crbnacional.org.br/presidente-da-conferencia-dos-religiosos-do-brasil-visita-dicasterios-do-vaticano-e-fortalece-dialogo-com-a-santa-se/"
-        },
-        {
-          "title": "CRB Nacional e CCM promovem primeira Atualização Missionária online para Consagradas e Consagrados",
-          "link": "https://crbnacional.org.br/crb-nacional-e-ccm-promovem-primeira-atualizacao-missionaria-online-para-consagradas-e-consagrados/"
         }
       ]
     }
