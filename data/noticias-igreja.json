@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-08T18:41:53.266800+00:00",
+      "updated_at": "2026-12-09T04:51:29.404452+00:00",
       "items": [
+        {
+          "title": "A gratidão de dom Jaime a dom Odilo Scherer pela intuição de criar a Edições CNBB",
+          "link": "https://www.cnbb.org.br/gratidao-a-dom-odilo-scherer-criacao-edicoes-cnbb/"
+        },
         {
           "title": "Campanha para a Evangelização: cinco motivos para participar da coleta dos dias 12 e 13 de dezembro",
           "link": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/"
@@ -34,10 +38,6 @@
         {
           "title": "Maria, cheia de graça, nos chama à santidade!",
           "link": "https://www.cnbb.org.br/maria-cheia-de-graca-nos-chama-a-santidade/"
-        },
-        {
-          "title": "O fruto maduro da fidelidade divina, convite à esperança",
-          "link": "https://www.cnbb.org.br/o-fruto-maduro-da-fidelidade-divina-convite-a-esperanca/"
         }
       ]
     },
