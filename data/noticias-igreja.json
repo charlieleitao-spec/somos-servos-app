@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-10T10:29:05.054554+00:00",
+      "updated_at": "2026-12-11T05:57:06.463001+00:00",
       "items": [
         {
-          "title": "Faleceu o bispo John Magee, secretário particular de três Papas",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/faleceu-bispo-john-magee-secretario-particular-tres-papas.html"
+          "title": "Vatican Media e AF Films ampliam colaboração com \"Investigating Jesus\"",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vatican-media-af-films-ampliam-colaboracao-investigating-jesus.html"
         },
         {
-          "title": "Leão XIV nomeia dom Cleonir Dalbosco arcebispo de Pelotas",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/nomeacao-brasil-arcebispo-pelotas-cleonir-dalbosco-bergmann.html"
+          "title": "Direitos Humanos: construindo a humanidade juntos",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/direitos-humanos-construindo-humanidade-juntos.html"
         },
         {
-          "title": "Evangelho de 10 de dezembro",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-10-dezembro-2026-dom-mario-spaki.html"
+          "title": "O abraço da Igreja aos pobres: um jantar sob a Colunata de São Pedro",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/jantar-pobres-sao-pedro-esmolaria-apostolica-basilica-paroquia.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-09T21:16:03.098651+00:00",
+      "updated_at": "2026-12-11T05:57:04.410582+00:00",
       "items": [
         {
-          "title": "3º Domingo do Advento",
-          "link": "https://www.cnbb.org.br/3o-domingo-do-advento-7/"
+          "title": "Brasil sediará, pela primeira vez fora de Roma, Encontro Internacional sobre Vida Consagrada e Proteção em 2027",
+          "link": "https://www.cnbb.org.br/brasil-sediara-pela-primeira-vez-fora-de-roma-o-iii-encontro-internacional-sobre-vida-consagrada-e-protecao-em-2027-edicao-atual-reune-300-liderancas-na-italia/"
         },
         {
-          "title": "A alegria do testemunho, a mística da consolação e a luz no deserto",
-          "link": "https://www.cnbb.org.br/a-alegria-do-testemunho-a-mistica-da-consolacao-e-a-luz-no-deserto/"
+          "title": "O Papa Francisco e o mistério do Maligno",
+          "link": "https://www.cnbb.org.br/o-papa-francisco-e-o-misterio-do-maligno/"
         },
         {
-          "title": "A alegria que nasce da Luz do Senhor",
-          "link": "https://www.cnbb.org.br/a-alegria-que-nasce-da-luz-do-senhor/"
+          "title": "Campanha da Evangelização: sua oferta é missão!",
+          "link": "https://www.cnbb.org.br/campanha-da-evangelizacao-sua-oferta-e-missao/"
         }
       ]
     },
@@ -45,8 +45,12 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-09T21:16:02.932384+00:00",
+      "updated_at": "2026-12-11T05:57:03.655870+00:00",
       "items": [
+        {
+          "title": "Brasil sediará o III Encontro Anual sobre Prevenção de Abusos na Vida Consagrada em 2027",
+          "link": "https://crbnacional.org.br/brasil-sediara-o-iii-encontro-anual-sobre-prevencao-de-abusos-na-vida-consagrada-em-2027/"
+        },
         {
           "title": "CRB Nacional participa de encontro internacional sobre prevenção de abusos na Vida Consagrada, em Roma",
           "link": "https://crbnacional.org.br/crb-nacional-participa-da-abertura-do-ii-encontro-internacional-sobre-a-prevencao-dos-abusos-na-vida-consagrada-em-roma/"
@@ -54,10 +58,6 @@
         {
           "title": "CRB Nacional manifesta repúdio às queimadas e à devastação da Amazônia",
           "link": "https://crbnacional.org.br/crb-nacional-manifesta-repudio-as-queimadas-e-a-devastacao-da-amazonia/"
-        },
-        {
-          "title": "Presidente da Conferência dos Religiosos do Brasil visita dicastérios do Vaticano e fortalece diálogo com a Santa Sé",
-          "link": "https://crbnacional.org.br/presidente-da-conferencia-dos-religiosos-do-brasil-visita-dicasterios-do-vaticano-e-fortalece-dialogo-com-a-santa-se/"
         }
       ]
     }
