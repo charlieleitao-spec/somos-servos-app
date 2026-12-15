@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-14T14:25:27.050601+00:00",
+      "updated_at": "2026-12-15T12:46:36.764940+00:00",
       "items": [
         {
-          "title": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-artistas-silencio-dicasterio-cultura-vaticano.html"
+          "title": "Polônia, o cardeal Dziwisz: a liberdade exige vigilância",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-cardeal-dziwisz-missa-aniversario-lei-marcial-45-anos.html"
         },
         {
-          "title": "Bispos de Nampula condenam massacres em Cabo Delgado e exigem fim imediato da guerra",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cabo-delgado-violencia-bispos-protecao-populacao-direitos.html"
+          "title": "\"A pastoral começa com a presença\": a missão dos Salesianos na Marinha ucraniana",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/salesianos-missao-marinha-ucraniana.html"
         },
         {
-          "title": "Lusofonias – MIÑÁN, o Irmãozinho",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/migracoes-mediterraneo-violencia-media-papa-francisco-natal.html"
+          "title": "Angola. Morte de criança de 3 anos expõe precariedade dos serviços de saúde no Moxico",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-bispos-angola-precariedade-servicos-saude-populacao-rural.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-14T14:25:27.624001+00:00",
+      "updated_at": "2026-12-15T12:46:36.357455+00:00",
       "items": [
         {
-          "title": "A Coleta para a Evangelização e o compromisso social, comunitário e missionário da Igreja",
-          "link": "https://www.cnbb.org.br/dom-anuar-coleta-para-a-evangelizacao-compromisso-social-comunitario-missionario-igreja/"
+          "title": "CNBB envia “Nota de Pesar” pelo falecimento do cacique Raoni Metuktire",
+          "link": "https://www.cnbb.org.br/cnbb-envia-nota-de-pesar-pelo-falecimento-do-cacique-raoni-metuktire/"
         },
         {
-          "title": "“Tire as sandálias dos pés, pois o lugar em que estas é terra sagrada” (Ex 3,5)",
-          "link": "https://www.cnbb.org.br/dom-carlos-jose-tire-as-sandalias-dos-pes-pois-o-lugar-em-que-estas-e-terra-sagrada/"
+          "title": "Nova data para oficina sobre mobilização de recursos para projetos de patrimônio cultural na Lei Rouanet",
+          "link": "https://www.cnbb.org.br/nova-data-oficina-mobilizacao-recursos-projetos-patrimonio-cultural-lei-rouanet/"
         },
         {
-          "title": "A alegria que nasce da presença do Senhor",
-          "link": "https://www.cnbb.org.br/dom-orani-a-alegria-que-nasce-da-presenca-do-senhor/"
+          "title": "Dom Carlos José toma posse em Limeira (SP) e diocese de Apucarana (PR) elege administrador diocesano",
+          "link": "https://www.cnbb.org.br/dom-carlos-jose-posse-limeira-administrador-diocesano-apucarana/"
         }
       ]
     },
@@ -45,8 +45,12 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-11T05:57:03.655870+00:00",
+      "updated_at": "2026-12-15T12:46:36.542216+00:00",
       "items": [
+        {
+          "title": "CRB Nacional se posiciona contra a redução da maioridade penal",
+          "link": "https://crbnacional.org.br/crb-nacional-se-posiciona-contra-a-reducao-da-maioridade-penal/"
+        },
         {
           "title": "Brasil sediará o III Encontro Anual sobre Prevenção de Abusos na Vida Consagrada em 2027",
           "link": "https://crbnacional.org.br/brasil-sediara-o-iii-encontro-anual-sobre-prevencao-de-abusos-na-vida-consagrada-em-2027/"
@@ -54,10 +58,6 @@
         {
           "title": "CRB Nacional participa de encontro internacional sobre prevenção de abusos na Vida Consagrada, em Roma",
           "link": "https://crbnacional.org.br/crb-nacional-participa-da-abertura-do-ii-encontro-internacional-sobre-a-prevencao-dos-abusos-na-vida-consagrada-em-roma/"
-        },
-        {
-          "title": "CRB Nacional manifesta repúdio às queimadas e à devastação da Amazônia",
-          "link": "https://crbnacional.org.br/crb-nacional-manifesta-repudio-as-queimadas-e-a-devastacao-da-amazonia/"
         }
       ]
     }
