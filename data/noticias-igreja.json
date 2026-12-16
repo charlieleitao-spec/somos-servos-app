@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-15T12:46:36.764940+00:00",
+      "updated_at": "2026-12-16T07:01:08.818566+00:00",
       "items": [
         {
-          "title": "Polônia, o cardeal Dziwisz: a liberdade exige vigilância",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-cardeal-dziwisz-missa-aniversario-lei-marcial-45-anos.html"
+          "title": "Mensagem de Natal dos bispos de Cuba: é urgente um novo caminho",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cuba-bispos-mensagem-natal.html"
         },
         {
-          "title": "\"A pastoral começa com a presença\": a missão dos Salesianos na Marinha ucraniana",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/salesianos-missao-marinha-ucraniana.html"
+          "title": "Angola aprova OGE 2027, Bispos apelam à oração por um processo eleitoral pacífico",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/oge-bispos-oracao-eleicoes-pacificas-paz-justica-saude-educacao.html"
         },
         {
-          "title": "Angola. Morte de criança de 3 anos expõe precariedade dos serviços de saúde no Moxico",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-bispos-angola-precariedade-servicos-saude-populacao-rural.html"
+          "title": "Discurso do Papa ao clero: uma palavra que renova, anima e faz bem",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/discurso-do-papa-ao-clero-uma-palavra-que-renova-anima-e-faz-b.html"
         }
       ]
     },
@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-15T12:46:36.357455+00:00",
+      "updated_at": "2026-12-16T07:01:05.016696+00:00",
       "items": [
+        {
+          "title": "Mensagem do Papa Leão XIV para o Dia Mundial da Paz: que a política desarme a tecnologia para servir à paz",
+          "link": "https://www.cnbb.org.br/mensagem-do-papa-leao-xiv-para-o-dia-mundial-da-paz-que-a-politica-desarme-a-tecnologia-para-servir-a-paz/"
+        },
         {
           "title": "CNBB envia “Nota de Pesar” pelo falecimento do cacique Raoni Metuktire",
           "link": "https://www.cnbb.org.br/cnbb-envia-nota-de-pesar-pelo-falecimento-do-cacique-raoni-metuktire/"
@@ -34,10 +38,6 @@
         {
           "title": "Nova data para oficina sobre mobilização de recursos para projetos de patrimônio cultural na Lei Rouanet",
           "link": "https://www.cnbb.org.br/nova-data-oficina-mobilizacao-recursos-projetos-patrimonio-cultural-lei-rouanet/"
-        },
-        {
-          "title": "Dom Carlos José toma posse em Limeira (SP) e diocese de Apucarana (PR) elege administrador diocesano",
-          "link": "https://www.cnbb.org.br/dom-carlos-jose-posse-limeira-administrador-diocesano-apucarana/"
         }
       ]
     },
@@ -45,19 +45,19 @@
       "name": "CRB Nacional",
       "page": "https://crbnacional.org.br/noticias/",
       "feed": "https://crbnacional.org.br/feed/",
-      "updated_at": "2026-12-15T12:46:36.542216+00:00",
+      "updated_at": "2026-12-16T07:01:04.810378+00:00",
       "items": [
         {
-          "title": "CRB Nacional se posiciona contra a redução da maioridade penal",
-          "link": "https://crbnacional.org.br/crb-nacional-se-posiciona-contra-a-reducao-da-maioridade-penal/"
+          "title": "CRB Nacional realiza treinamento com representantes das Regionais sobre sistema de cursos e eventos",
+          "link": "https://crbnacional.org.br/crb-nacional-realiza-treinamento-com-representantes-das-regionais-sobre-sistema-de-cursos-e-eventos/"
         },
         {
-          "title": "Brasil sediará o III Encontro Anual sobre Prevenção de Abusos na Vida Consagrada em 2027",
-          "link": "https://crbnacional.org.br/brasil-sediara-o-iii-encontro-anual-sobre-prevencao-de-abusos-na-vida-consagrada-em-2027/"
+          "title": "CRB Nacional reúne colaboradores da sede em momento de agradecimento e confraternização",
+          "link": "https://crbnacional.org.br/crb-nacional-reune-colaboradores-da-sede-em-momento-de-agradecimento-e-confraternizacao/"
         },
         {
-          "title": "CRB Nacional participa de encontro internacional sobre prevenção de abusos na Vida Consagrada, em Roma",
-          "link": "https://crbnacional.org.br/crb-nacional-participa-da-abertura-do-ii-encontro-internacional-sobre-a-prevencao-dos-abusos-na-vida-consagrada-em-roma/"
+          "title": "CRB Nacional parabeniza Irmã Rosita Milesi pelo título de Cidadã Honorária de Brasília",
+          "link": "https://crbnacional.org.br/crb-nacional-parabeniza-irma-rosita-milesi-pelo-titulo-de-cidada-honoraria-de-brasilia/"
         }
       ]
     }
