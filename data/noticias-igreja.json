@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-17T16:40:01.145092+00:00",
+      "updated_at": "2026-12-17T22:13:25.005023+00:00",
       "items": [
+        {
+          "title": "Setor de Música Litúrgica da CNBB disponibiliza subsídio “Cantar o ciclo de Natal do Senhor”",
+          "link": "https://www.cnbb.org.br/setor-de-musica-liturgica-da-cnbb-disponibiliza-subsidio-cantar-o-ciclo-de-natal-do-senhor/"
+        },
         {
           "title": "Catedral de Nossa Senhora do Pilar é reaberta em São João del-Rei após dois anos de restauração",
           "link": "https://www.cnbb.org.br/catedral-de-nossa-senhora-do-pilar-e-reaberta-em-sao-joao-del-rei-apos-dois-anos-de-restauracao/"
@@ -34,10 +38,6 @@
         {
           "title": "A liberdade para além das grades",
           "link": "https://www.cnbb.org.br/a-liberdade-para-alem-das-grades/"
-        },
-        {
-          "title": "Acolhida",
-          "link": "https://www.cnbb.org.br/acolhida/"
         }
       ]
     },
