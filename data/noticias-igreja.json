@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-18T16:21:05.296992+00:00",
+      "updated_at": "2026-12-18T22:08:22.577095+00:00",
       "items": [
         {
-          "title": "Papa: a vida de cada jovem é uma obra-prima única de Deus!",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-saudacao-jovens-acao-catolica-italiana.html"
+          "title": "Ataques russos também atingem a cultura: mais de 350 artistas mortos na Ucrânia",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/bailarina-ucraniana-natalia-korobochka-morre-em-ataque-russo.html"
         },
         {
-          "title": "Leão XIV se encontra com bispos poloneses: construir unidade, construir pontes",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-bispos-polonia-vaticano-unidade.html"
+          "title": "Incêndio destrói igreja histórica dos cossacos na ilha de Khortytsia, Ucrânia",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-incendio-igreja-historica-cossacos-ilha-khortytsia.html"
         },
         {
-          "title": "Félix Varela, construtor de pontes entre fé, cultura e liberdade",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/legado-de-felix-varela-entre-fe-cultura-e-liberdade.html"
+          "title": "Alasca, missionários no fim do mundo",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/alasca-igreja-catolica-missionarios-documentario.html"
         }
       ]
     },
