@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-17T16:40:11.728458+00:00",
+      "updated_at": "2026-12-18T16:21:05.296992+00:00",
       "items": [
         {
-          "title": "Comunidade Colo de Deus em Aparecida: a força do Evangelho",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/comunidade-colo-deus-aparecida-forca-evangelho.html"
+          "title": "Papa: a vida de cada jovem é uma obra-prima única de Deus!",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-saudacao-jovens-acao-catolica-italiana.html"
         },
         {
-          "title": "Colômbia, mensagem de Natal dos bispos: desarmar os corações e depor as armas",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/colombia-mensagem-natal-bispos-desarmar-coracoes.html"
+          "title": "Leão XIV se encontra com bispos poloneses: construir unidade, construir pontes",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-bispos-polonia-vaticano-unidade.html"
         },
         {
-          "title": "Pizzaballa em Gaza para o Natal: visitas e encontros com toda a comunidade",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html"
+          "title": "Félix Varela, construtor de pontes entre fé, cultura e liberdade",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/legado-de-felix-varela-entre-fe-cultura-e-liberdade.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-17T22:13:25.005023+00:00",
+      "updated_at": "2026-12-18T16:21:04.924969+00:00",
       "items": [
         {
-          "title": "Setor de Música Litúrgica da CNBB disponibiliza subsídio “Cantar o ciclo de Natal do Senhor”",
-          "link": "https://www.cnbb.org.br/setor-de-musica-liturgica-da-cnbb-disponibiliza-subsidio-cantar-o-ciclo-de-natal-do-senhor/"
+          "title": "“Estai sempre alegres”",
+          "link": "https://www.cnbb.org.br/estai-sempre-alegres/"
         },
         {
-          "title": "Catedral de Nossa Senhora do Pilar é reaberta em São João del-Rei após dois anos de restauração",
-          "link": "https://www.cnbb.org.br/catedral-de-nossa-senhora-do-pilar-e-reaberta-em-sao-joao-del-rei-apos-dois-anos-de-restauracao/"
+          "title": "A visibilidade de Deus pela Encarnação do Verbo",
+          "link": "https://www.cnbb.org.br/a-visibilidade-de-deus-pela-encarnacao-do-verbo/"
         },
         {
-          "title": "A liberdade para além das grades",
-          "link": "https://www.cnbb.org.br/a-liberdade-para-alem-das-grades/"
+          "title": "Recordações sobre o Natal",
+          "link": "https://www.cnbb.org.br/recordacoes-sobre-o-natal/"
         }
       ]
     },
