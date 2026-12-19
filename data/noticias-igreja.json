@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-19T14:17:28.715330+00:00",
+      "updated_at": "2026-12-19T19:52:01.416821+00:00",
       "items": [
+        {
+          "title": "Ucrânia, Cuba, Venezuela: as correntes quebradas pela esperança do Natal",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-cuba-venezuela-correntes-quebradas-esperanca.html"
+        },
+        {
+          "title": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cavadini-somos-amados-humanidade-teologia-bento-leao.html"
+        },
         {
           "title": "São Belarmino, a paróquia que aguarda o Papa Leão",
           "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html"
-        },
-        {
-          "title": "Papa Leão destaca missão da teologia e legado de Bento XVI",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html"
-        },
-        {
-          "title": "Em breve beatificados três mártires, testemunhas da fé",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/beatificados-tres-martires-testemunhas-fe.html"
         }
       ]
     },
@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-19T14:17:28.673844+00:00",
+      "updated_at": "2026-12-19T19:52:01.042669+00:00",
       "items": [
+        {
+          "title": "A casa edificada por Deus e o sim que abre as portas ao Salvador",
+          "link": "https://www.cnbb.org.br/dom-anuar-casa-edificada-por-deus-sim-abre-portas-ao-salvador/"
+        },
         {
           "title": "A morada incriada do Verbo e o silêncio contemplativo da Mãe de Deus",
           "link": "https://www.cnbb.org.br/dom-george-morada-incriada-do-verbo-silencio-contemplativo-da-mae-de-deus/"
@@ -34,10 +38,6 @@
         {
           "title": "A morada de Deus na obediência da Fé",
           "link": "https://www.cnbb.org.br/dom-altieri-a-morada-de-deus-na-obediencia-da-fe/"
-        },
-        {
-          "title": "A casa pronta para o sim que abre as portas ao Salvador",
-          "link": "https://www.cnbb.org.br/dom-diamantino-casa-pronta-sim-abre-as-portas-ao-salvador/"
         }
       ]
     },
