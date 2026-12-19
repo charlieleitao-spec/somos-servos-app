@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-19T08:01:35.452822+00:00",
+      "updated_at": "2026-12-19T14:17:28.715330+00:00",
       "items": [
         {
-          "title": "2027: a nova (des)ordem mundial e os velhos desafios",
-          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html"
+          "title": "São Belarmino, a paróquia que aguarda o Papa Leão",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html"
         },
         {
-          "title": "Antonio Cardoso na Canção e a Prece: A voz de Maria",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-voz-maria.html"
+          "title": "Papa Leão destaca missão da teologia e legado de Bento XVI",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html"
         },
         {
-          "title": "Reflexão para o IV Domingo do Advento",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-iv-domingo-advento.html"
+          "title": "Em breve beatificados três mártires, testemunhas da fé",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/beatificados-tres-martires-testemunhas-fe.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-18T16:21:04.924969+00:00",
+      "updated_at": "2026-12-19T14:17:28.673844+00:00",
       "items": [
         {
-          "title": "“Estai sempre alegres”",
-          "link": "https://www.cnbb.org.br/estai-sempre-alegres/"
+          "title": "A morada incriada do Verbo e o silêncio contemplativo da Mãe de Deus",
+          "link": "https://www.cnbb.org.br/dom-george-morada-incriada-do-verbo-silencio-contemplativo-da-mae-de-deus/"
         },
         {
-          "title": "A visibilidade de Deus pela Encarnação do Verbo",
-          "link": "https://www.cnbb.org.br/a-visibilidade-de-deus-pela-encarnacao-do-verbo/"
+          "title": "A morada de Deus na obediência da Fé",
+          "link": "https://www.cnbb.org.br/dom-altieri-a-morada-de-deus-na-obediencia-da-fe/"
         },
         {
-          "title": "Recordações sobre o Natal",
-          "link": "https://www.cnbb.org.br/recordacoes-sobre-o-natal/"
+          "title": "A casa pronta para o sim que abre as portas ao Salvador",
+          "link": "https://www.cnbb.org.br/dom-diamantino-casa-pronta-sim-abre-as-portas-ao-salvador/"
         }
       ]
     },
