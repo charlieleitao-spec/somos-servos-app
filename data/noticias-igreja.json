@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-19T19:52:01.416821+00:00",
+      "updated_at": "2026-12-20T12:32:37.497799+00:00",
       "items": [
         {
-          "title": "Ucrânia, Cuba, Venezuela: as correntes quebradas pela esperança do Natal",
-          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-cuba-venezuela-correntes-quebradas-esperanca.html"
+          "title": "Papa, esperança na trégua natalina entre a Rússia e a Ucrânia",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-esperanca-tregua-natalina-russia-ucrania.html"
         },
         {
-          "title": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cavadini-somos-amados-humanidade-teologia-bento-leao.html"
+          "title": "O Papa: não temais, o Senhor vem! “Ele pede para ser acolhido na nossa vida\"",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-temais-senhor-vem-pede-para-ser-acolhido-angelus.html"
         },
         {
-          "title": "São Belarmino, a paróquia que aguarda o Papa Leão",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html"
+          "title": "Sem os cristãos, a Síria não seria mais um mosaico cultural",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cristaos-siria-nao-mosaico-cultural-maristas.html"
         }
       ]
     },
@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-19T19:52:01.042669+00:00",
+      "updated_at": "2026-12-20T12:32:37.651932+00:00",
       "items": [
+        {
+          "title": "A obediência da fé diante da Encarnação",
+          "link": "https://www.cnbb.org.br/dom-orani-a-obediencia-da-fe-diante-da-encarnacao/"
+        },
         {
           "title": "A casa edificada por Deus e o sim que abre as portas ao Salvador",
           "link": "https://www.cnbb.org.br/dom-anuar-casa-edificada-por-deus-sim-abre-portas-ao-salvador/"
@@ -34,10 +38,6 @@
         {
           "title": "A morada incriada do Verbo e o silêncio contemplativo da Mãe de Deus",
           "link": "https://www.cnbb.org.br/dom-george-morada-incriada-do-verbo-silencio-contemplativo-da-mae-de-deus/"
-        },
-        {
-          "title": "A morada de Deus na obediência da Fé",
-          "link": "https://www.cnbb.org.br/dom-altieri-a-morada-de-deus-na-obediencia-da-fe/"
         }
       ]
     },
