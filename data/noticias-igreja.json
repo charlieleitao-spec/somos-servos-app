@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-20T18:33:03.404551+00:00",
+      "updated_at": "2026-12-21T15:41:19.028073+00:00",
       "items": [
         {
-          "title": "Papa Leão XIV encontra as crianças da Paróquia São Roberto Belarmino",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontra-criancas-paroquia-roberto-belarmino.html"
+          "title": "Tagle: Cúria Romana, uma casa de comunhão num mundo dividido",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-saudacao-curia-romana-papa-leao-xiv.html"
         },
         {
-          "title": "O Papa: o bem-estar, devemos usá-lo em benefício daqueles que estão à margem",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-bem-estar-devemos-usa-lo-beneficio-outros-paroquia.html"
+          "title": "Na Amazônia, à espera do Salvador sob um teto de palha",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/amazonia-espera-salvador-sob-teto-palha.html"
         },
         {
-          "title": "Hebdomada Papae: as notícias em latim",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-noticias-latim.html"
+          "title": "A Paz floresce e permanece em todos os tempos",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/paz-floresce-permanece-todos-tempos.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-20T12:32:37.651932+00:00",
+      "updated_at": "2026-12-21T15:41:16.693746+00:00",
       "items": [
         {
-          "title": "A obediência da fé diante da Encarnação",
-          "link": "https://www.cnbb.org.br/dom-orani-a-obediencia-da-fe-diante-da-encarnacao/"
+          "title": "Futuros beatos: Papa Leão XIV reconhece martírio de padre Rodolfo Lunkenbein e Simão Bororo",
+          "link": "https://www.cnbb.org.br/futuros-beatos-martirio-rodolfo-lunkenbein-simao-bororo/"
         },
         {
-          "title": "A casa edificada por Deus e o sim que abre as portas ao Salvador",
-          "link": "https://www.cnbb.org.br/dom-anuar-casa-edificada-por-deus-sim-abre-portas-ao-salvador/"
+          "title": "Visitas a brasileiros no exterior e articulação sinodal marcam trabalho da Comissão para a Ação Missionária da CNBB em 2026",
+          "link": "https://www.cnbb.org.br/trabalho-comissao-acao-missionaria-da-cnbb-em-2026/"
         },
         {
-          "title": "A morada incriada do Verbo e o silêncio contemplativo da Mãe de Deus",
-          "link": "https://www.cnbb.org.br/dom-george-morada-incriada-do-verbo-silencio-contemplativo-da-mae-de-deus/"
+          "title": "Retrospectiva 2026: Comissão para a Animação Bíblico-Catequética fortalece ações de formação e evangelização",
+          "link": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-animacao-biblico-catequetica-fortalece-acoes-de-formacao-e-evangelizacao/"
         }
       ]
     },
