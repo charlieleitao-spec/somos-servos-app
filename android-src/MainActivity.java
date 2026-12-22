@@ -34,11 +34,16 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 import com.getcapacitor.BridgeActivity;
 import com.getcapacitor.BridgeWebViewClient;
+import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.text.DateFormat;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.regex.Pattern;
+import java.util.stream.Collectors;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -91,6 +96,27 @@ public class MainActivity extends BridgeActivity {
         })()
         """;
 
+    private static final String TODAY_WITH_CANONICAL_GRADES = """
+        (calendar => {
+          const grades = new Map(calendar.map(([, , title, grade]) => [title, grade]));
+          const day = document.querySelector('#hs-dia');
+          const title = day?.querySelector('.hs-titulo');
+          const tag = day?.querySelector('.hs-tag.o');
+          const todayGrade = grades.get(title?.textContent.trim());
+          if (tag && todayGrade) tag.textContent = todayGrade;
+
+          document.querySelectorAll('#hs-lista li, #hs-prox li').forEach(item => {
+            const match = item.textContent.match(/^(.*? – )(.+) [(][^()]+[)]$/);
+            if (!match) return;
+            const grade = grades.get(match[2]);
+            if (grade) item.textContent = match[1] + match[2] + ' (' + grade + ')';
+          });
+
+          return title ? day.innerText + '\\n\\n' +
+            (document.querySelector('#hs-prox')?.innerText || '') : null;
+        })
+        """;
+
     private WebView blog;
     private WebView local;
     private FrameLayout content;
@@ -103,6 +129,7 @@ public class MainActivity extends BridgeActivity {
     private String failedUrl;
     private boolean showingLocal;
     private String openedDate;
+    private JSONArray calendar;
 
     @Override
     public void onCreate(Bundle state) {
@@ -111,6 +138,12 @@ public class MainActivity extends BridgeActivity {
 
         cache = getSharedPreferences("hoje-offline", MODE_PRIVATE);
         savedArticles = getSharedPreferences("artigos-offline", MODE_PRIVATE);
+        try (var reader = new BufferedReader(new InputStreamReader(
+                getAssets().open("public/android-calendar.json"), StandardCharsets.UTF_8))) {
+            calendar = new JSONArray(reader.lines().collect(Collectors.joining()));
+        } catch (IOException | JSONException ignored) {
+            calendar = new JSONArray();
+        }
         local = getBridge().getWebView();
         setUpLayout();
         setUpLocalView();
@@ -501,9 +534,7 @@ public class MainActivity extends BridgeActivity {
     }
 
     private void saveToday(WebView view) {
-        view.evaluateJavascript("document.querySelector('#hs-dia .hs-titulo') ? "
-                + "document.querySelector('#hs-dia').innerText + '\\n\\n' + "
-                + "(document.querySelector('#hs-prox')?.innerText || '') : null", value -> {
+        view.evaluateJavascript(TODAY_WITH_CANONICAL_GRADES + "(" + calendar + ")", value -> {
             if (failedUrl != null || !isToday(view.getUrl())) return;
             try {
                 JSONArray result = new JSONArray("[" + value + "]");

@@ -2,6 +2,7 @@
 
 const reminderPreference = 'daily-reminder-enabled';
 const scheduleVersion = 'daily-reminder-schedule';
+const scheduleRevision = '2';
 const channelId = 'celebracao-servita';
 const dailyIdBase = 2750000;
 const horizon = 90;
@@ -48,15 +49,18 @@ async function setUpReminder() {
 
   async function renewSchedule() {
     const now = new Date();
-    const stamp = [now.toDateString(), Intl.DateTimeFormat().resolvedOptions().timeZone].join('|');
-    if (localStorage.getItem(scheduleVersion) === stamp) return;
+    const previousStamp = localStorage.getItem(scheduleVersion);
+    const stamp = [scheduleRevision, now.toDateString(), Intl.DateTimeFormat().resolvedOptions().timeZone].join('|');
+    if (previousStamp === stamp) return;
 
-    const response = await fetch('./android-calendar.json');
+    const response = await fetch(`./android-calendar.json?v=${scheduleRevision}`);
     if (!response.ok) throw new Error('Calendário indisponível');
     const entries = await response.json();
     const upcoming = upcomingReminders(entries, now);
     await plugin.createChannel({ id: channelId, name: 'Celebração servita do dia', importance: 3 });
-    // IDs por dia substituem agendamentos existentes, inclusive após mudança de fuso.
+    // A migração remove os avisos gravados pelo app anterior, inclusive os fora da nova janela.
+    if (!previousStamp?.startsWith(scheduleRevision + '|')) await cancelPending();
+    // Na renovação normal, os IDs por dia substituem agendamentos existentes.
     await plugin.schedule({ notifications: upcoming });
     localStorage.setItem(scheduleVersion, stamp);
   }

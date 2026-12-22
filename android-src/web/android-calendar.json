@@ -3,13 +3,13 @@
     1,
     12,
     "Santo Antônio Maria Pucci",
-    "Memória"
+    "Festa"
   ],
   [
     1,
     15,
     "Tiago de \"Città della Pieve\"",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     2,
@@ -39,7 +39,7 @@
     5,
     4,
     "São Peregrino de Forlì",
-    "Memória"
+    "Festa"
   ],
   [
     5,
@@ -51,7 +51,7 @@
     5,
     11,
     "Benincasa de Montepulciano",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     5,
@@ -69,37 +69,37 @@
     6,
     19,
     "Santa Juliana de Florença",
-    "Memória"
+    "Festa"
   ],
   [
     6,
     27,
     "Tomás de Orvieto",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     7,
     1,
     "Fernando Maria Baccilieri",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     7,
     4,
     "Ubaldo de Sansepolcro",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     7,
     13,
     "Santa Clélia Barbieri",
-    "Memória facultativa"
+    "Memória"
   ],
   [
     8,
     23,
     "São Filipe Benizi",
-    "Memória"
+    "Festa"
   ],
   [
     8,
@@ -117,19 +117,19 @@
     8,
     31,
     "André de Sansepolcro",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     9,
     1,
     "Joana de Florença",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     9,
     5,
     "Maria Madalena da Paixão",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     9,
@@ -147,13 +147,13 @@
     9,
     17,
     "Cecília Eusepi",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     9,
     22,
     "Dedicação da Basílica de Monte Senário",
-    "Memória facultativa"
+    "Memória"
   ],
   [
     10,
@@ -171,7 +171,7 @@
     11,
     16,
     "Todos os Santos e Santas da Ordem",
-    "Solenidade"
+    "Festa"
   ],
   [
     11,
@@ -183,12 +183,12 @@
     12,
     10,
     "Jerônimo de Sant'Angelo in Vado",
-    "Memória"
+    "Memória facultativa"
   ],
   [
     12,
     15,
     "Boaventura de Pistoia",
-    "Memória"
+    "Memória facultativa"
   ]
 ]

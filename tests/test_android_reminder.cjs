@@ -23,3 +23,64 @@ const leapYear = upcomingReminders(calendar, new Date(2028, 1, 28, 12));
 assert.equal(new Date(leapYear[0].schedule.at).getDate(), 29);
 assert.equal(new Date(leapYear[1].schedule.at).getDate(), 1);
 console.log('PASS: títulos do santoral, horário local, renovação sem duplicatas e ano bissexto.');
+
+async function testUpgrade() {
+  const fs = require('node:fs');
+  const vm = require('node:vm');
+  const source = fs.readFileSync(require.resolve('../android-src/web/android-reminder.js'), 'utf8');
+  const now = new Date(2027, 0, 11, 12);
+  const oldStamp = [now.toDateString(), Intl.DateTimeFormat().resolvedOptions().timeZone].join('|');
+  const pendingId = upcomingReminders(calendar, now)[0].id;
+  const settings = new Map([
+    ['daily-reminder-enabled', 'true'],
+    ['daily-reminder-schedule', oldStamp],
+  ]);
+  const actions = [];
+  const plugin = {
+    checkPermissions: async () => ({ display: 'granted' }),
+    getPending: async () => ({ notifications: [{ id: pendingId }, { id: 42 }] }),
+    createChannel: async () => {},
+    async cancel({ notifications }) {
+      actions.push('cancel');
+      assert.equal(notifications.map(({ id }) => id).join(), String(pendingId));
+    },
+    async schedule({ notifications }) {
+      actions.push('schedule');
+      assert.equal(notifications[0].id, pendingId);
+      assert.match(notifications[0].body, /^Festa /);
+    },
+  };
+  const button = { addEventListener() {} };
+  const context = {
+    window: { Capacitor: { Plugins: { LocalNotifications: plugin } }, addEventListener() {} },
+    document: { getElementById: id => id === 'reminder' ? button : {} },
+    localStorage: {
+      getItem: key => settings.get(key),
+      setItem: (key, value) => settings.set(key, value),
+      removeItem: key => settings.delete(key),
+    },
+    Date: class extends Date {
+      constructor(...args) { super(...(args.length ? args : [now.getTime()])); }
+    },
+    console,
+    fetch: async url => {
+      assert.match(url, /^\.\/android-calendar\.json\?v=/);
+      return { ok: true, json: async () => calendar };
+    },
+  };
+
+  vm.runInNewContext(source.replace("if (typeof window !== 'undefined') setUpReminder();", ''), context);
+  await vm.runInNewContext('setUpReminder()', context);
+  assert.deepEqual(actions, ['cancel', 'schedule']);
+  assert.equal(settings.get('daily-reminder-enabled'), 'true');
+  assert.notEqual(settings.get('daily-reminder-schedule'), oldStamp);
+  await vm.runInNewContext('setUpReminder()', context);
+  assert.deepEqual(actions, ['cancel', 'schedule']);
+}
+
+testUpgrade().then(() => {
+  console.log('PASS: migração no mesmo dia substitui os avisos antigos e preserva a preferência.');
+}).catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});

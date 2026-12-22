@@ -1,6 +1,6 @@
 {
   "name": "somos-servos-app",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "private": true,
   "description": "Aplicativo instalável do blog Somos Servos",
   "scripts": {
