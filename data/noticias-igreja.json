@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-21T23:04:55.670404+00:00",
+      "updated_at": "2026-12-22T15:56:23.361132+00:00",
       "items": [
         {
-          "title": "No Gemelli, Parolin abençoa a obra do Centro Coração dedicado ao Papa Francisco",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/gemelli-parolin-abencoa-obra-centro-coracao-dedicado-francisco.html"
+          "title": "Ataques russos matam mais um músico; violinista seguia para ensaio em Zaporizhzhia",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataque-russo-zaporizhzhia-mata-violinista.html"
         },
         {
-          "title": "O Natal no sul do Líbano, entre alegrias e medos dos moradores das aldeias",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-sul-libano-alegrias-medos-moradores-escola-guerra.html"
+          "title": "Tensões entre Cuba e os EUA: dom Coakley pede paz, diálogo e assistência humanitária",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/tensoes-cuba-eua-dom-coakley-paz-dialogo.html"
         },
         {
-          "title": "Tagle: Cúria Romana, uma casa de comunhão num mundo dividido",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-saudacao-curia-romana-papa-leao-xiv.html"
+          "title": "Imagens 3D de Leão XIV em telões em Roma e Milão",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/leao-xiv-dicasterio-comunicacao-imagens-roma-milao.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-21T23:04:55.195823+00:00",
+      "updated_at": "2026-12-22T15:56:20.498381+00:00",
       "items": [
         {
-          "title": "Confissão no Advento",
-          "link": "https://www.cnbb.org.br/cardeal-orani-confissao-no-advento/"
+          "title": "Papa aceita renúncia de Dom Odilo Cardeal Scherer; Dom Sergio da Rocha assume a Arquidiocese de São Paulo",
+          "link": "https://www.cnbb.org.br/papa-aceita-renuncia-de-dom-odilo-cardeal-scherer-dom-sergio-da-rocha-assume-a-arquidiocese-de-sao-paulo/"
         },
         {
-          "title": "Missão da Família",
-          "link": "https://www.cnbb.org.br/missao-da-familia/"
+          "title": "Em 2026, Comissão para a Ação Sociotransformadora fortalece integração pastoral e presença nas bases",
+          "link": "https://www.cnbb.org.br/retrospectiva-2026-acao-sociotransformadora-integracao-pastoral-presenca-bases/"
         },
         {
-          "title": "“Hoje vos nasceu na cidade de Davi um Salvador”, Lc 2,11",
-          "link": "https://www.cnbb.org.br/hoje-vos-nasceu-na-cidade-de-davi-um-salvador-lc-211/"
+          "title": "Com 19 pareceres, Comissão para a Doutrina da Fé contribui para fidelidade e integridade na transmissão do magistério",
+          "link": "https://www.cnbb.org.br/pareceres-comissao-doutrina-da-fe-fidelidade-integridade-transmissao-magisterio/"
         }
       ]
     },
