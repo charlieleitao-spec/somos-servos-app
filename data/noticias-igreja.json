@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-22T15:56:23.361132+00:00",
+      "updated_at": "2026-12-23T11:35:45.704153+00:00",
       "items": [
         {
-          "title": "Ataques russos matam mais um músico; violinista seguia para ensaio em Zaporizhzhia",
-          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataque-russo-zaporizhzhia-mata-violinista.html"
+          "title": "Português percorreu mais de 5 mil quilômetros para encontrar Leão XIV",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/portugal-marcio-almeida-5-mil-quilometros-vaticano-leao-xiv.html"
         },
         {
-          "title": "Tensões entre Cuba e os EUA: dom Coakley pede paz, diálogo e assistência humanitária",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/tensoes-cuba-eua-dom-coakley-paz-dialogo.html"
+          "title": "Angola. Dioceses da CEAST avançam na implementação da sinodalidade",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-bispos-seminario-sinodalidade-jovens-missao-leigos.html"
         },
         {
-          "title": "Imagens 3D de Leão XIV em telões em Roma e Milão",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/leao-xiv-dicasterio-comunicacao-imagens-roma-milao.html"
+          "title": "Dom Odilo destaca trajetória de seu sucessor e faz balanço de seu ministério em São Paulo",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-odilo-destaca-trajetoria-sucessor-balanco-ministerio.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-22T15:56:20.498381+00:00",
+      "updated_at": "2026-12-23T11:35:46.158795+00:00",
       "items": [
+        {
+          "title": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacional",
+          "link": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/"
+        },
+        {
+          "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
+          "link": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/"
+        },
         {
           "title": "Papa aceita renúncia de Dom Odilo Cardeal Scherer; Dom Sergio da Rocha assume a Arquidiocese de São Paulo",
           "link": "https://www.cnbb.org.br/papa-aceita-renuncia-de-dom-odilo-cardeal-scherer-dom-sergio-da-rocha-assume-a-arquidiocese-de-sao-paulo/"
-        },
-        {
-          "title": "Em 2026, Comissão para a Ação Sociotransformadora fortalece integração pastoral e presença nas bases",
-          "link": "https://www.cnbb.org.br/retrospectiva-2026-acao-sociotransformadora-integracao-pastoral-presenca-bases/"
-        },
-        {
-          "title": "Com 19 pareceres, Comissão para a Doutrina da Fé contribui para fidelidade e integridade na transmissão do magistério",
-          "link": "https://www.cnbb.org.br/pareceres-comissao-doutrina-da-fe-fidelidade-integridade-transmissao-magisterio/"
         }
       ]
     },
