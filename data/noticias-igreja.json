@@ -5,8 +5,12 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-24T17:19:28.901408+00:00",
+      "updated_at": "2026-12-24T23:02:34.735179+00:00",
       "items": [
+        {
+          "title": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-noite-natal-deus-companheiro-caminho-jesus.html"
+        },
         {
           "title": "Pastoral Penitenciária na Beira, em Moçambique, promove Natal do recluso",
           "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-mocambique-natal-pastoral-reclusos-solidariedade-pobres.html"
@@ -14,10 +18,6 @@
         {
           "title": "O significado da Encarnação do Verbo",
           "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/significado-encarnacao-verbo.html"
-        },
-        {
-          "title": "Na Terra Santa ferida pela guerra, Belém celebra o nascimento do Príncipe da Paz",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/belem-terra-santa-natal-patriarca-latino-pizzaballa.html"
         }
       ]
     },
