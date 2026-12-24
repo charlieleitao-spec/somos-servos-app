@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-24T08:57:52.461648+00:00",
+      "updated_at": "2026-12-24T17:19:28.901408+00:00",
       "items": [
         {
-          "title": "Curiosidades sobre a Igreja Católica: porque o Natal é celebrado",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-porque-natal-celebrado.html"
+          "title": "Pastoral Penitenciária na Beira, em Moçambique, promove Natal do recluso",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-mocambique-natal-pastoral-reclusos-solidariedade-pobres.html"
         },
         {
-          "title": "Cardeal Tempesta: Natal, o dia em que nasceu a vida",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-dia-nasceu-vida-cardeal-tempesta.html"
+          "title": "O significado da Encarnação do Verbo",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/significado-encarnacao-verbo.html"
         },
         {
-          "title": "Entrevista com o cardeal Sérgio da Rocha: “eu mudo de casa, mas não mudo de família”",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entrevista-cardeal-sergio-rocha-mudo-casa.html"
+          "title": "Na Terra Santa ferida pela guerra, Belém celebra o nascimento do Príncipe da Paz",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/belem-terra-santa-natal-patriarca-latino-pizzaballa.html"
         }
       ]
     },
@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-23T11:35:46.158795+00:00",
+      "updated_at": "2026-12-24T17:19:26.799202+00:00",
       "items": [
+        {
+          "title": "“Eu vos anuncio uma grande alegria”: conheça a mensagem da CNBB para o Natal do Senhor",
+          "link": "https://www.cnbb.org.br/eu-vos-anuncio-uma-grande-alegria-conheca-a-mensagem-da-cnbb-para-o-natal-do-senhor/"
+        },
         {
           "title": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacional",
           "link": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/"
@@ -34,10 +38,6 @@
         {
           "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
           "link": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/"
-        },
-        {
-          "title": "Papa aceita renúncia de Dom Odilo Cardeal Scherer; Dom Sergio da Rocha assume a Arquidiocese de São Paulo",
-          "link": "https://www.cnbb.org.br/papa-aceita-renuncia-de-dom-odilo-cardeal-scherer-dom-sergio-da-rocha-assume-a-arquidiocese-de-sao-paulo/"
         }
       ]
     },
