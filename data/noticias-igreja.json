@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-26T11:02:59.281459+00:00",
+      "updated_at": "2026-12-26T17:43:45.395455+00:00",
       "items": [
         {
-          "title": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html"
+          "title": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-telegrama-morte-cardeal-justin-rigali.html"
         },
         {
-          "title": "Reflexão para o Domingo Dia da Sagrada Família",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-domingo-dia-sagrada-familia.html"
+          "title": "Leão XIV: que Santo Estêvão dê coragem e perseverança aos cristãos perseguidos",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-angelus-santo-estevao-cristaos-perseguidos.html"
         },
         {
-          "title": "Antonio Cardoso na Canção e a Prece: Um lar abençoado",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-lar-abencoado.html"
+          "title": "Angola: Bispos apelam ao amor, solidariedade, justiça e paz na celebração do Natal",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-natal-bispos-paz-solidariedade-justica-partilha.html"
         }
       ]
     },
