@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-25T15:47:43.211812+00:00",
+      "updated_at": "2026-12-26T11:02:59.281459+00:00",
       "items": [
         {
-          "title": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-urbi-et-orbi-natal-2026.html"
+          "title": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
+          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html"
         },
         {
-          "title": "Moçambique: Ataque a Comunidade cristã de Nipepe deixa 32 mortos no Niassa",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html"
+          "title": "Reflexão para o Domingo Dia da Sagrada Família",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-domingo-dia-sagrada-familia.html"
         },
         {
-          "title": "Papa: as guerras desfiguram o rosto de Cristo",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-natal-2026-homilia.html"
+          "title": "Antonio Cardoso na Canção e a Prece: Um lar abençoado",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-lar-abencoado.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-24T17:19:26.799202+00:00",
+      "updated_at": "2026-12-26T11:02:59.267173+00:00",
       "items": [
+        {
+          "title": "Comissão para o Laicato amplia iniciativas de formação e participação dos cristãos leigos na missão da Igreja em 2026",
+          "link": "https://www.cnbb.org.br/comissao-para-o-laicato-amplia-iniciativas-de-formacao-e-participacao-dos-cristaos-leigos-e-leigas-na-missao-da-igreja-em-2026/"
+        },
+        {
+          "title": "Formação, mobilização e cuidado com as famílias pautam atuação da Comissão para a Vida e a Família em 2026",
+          "link": "https://www.cnbb.org.br/formacao-mobilizacao-e-cuidado-com-as-familias-pautam-atuacao-da-comissao-para-a-vida-e-a-familia-em-2026/"
+        },
         {
           "title": "“Eu vos anuncio uma grande alegria”: conheça a mensagem da CNBB para o Natal do Senhor",
           "link": "https://www.cnbb.org.br/eu-vos-anuncio-uma-grande-alegria-conheca-a-mensagem-da-cnbb-para-o-natal-do-senhor/"
-        },
-        {
-          "title": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacional",
-          "link": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/"
-        },
-        {
-          "title": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
-          "link": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/"
         }
       ]
     },
