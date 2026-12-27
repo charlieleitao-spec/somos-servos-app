@@ -5,8 +5,12 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-27T16:59:29.544698+00:00",
+      "updated_at": "2026-12-27T22:25:12.223633+00:00",
       "items": [
+        {
+          "title": "Ucrânia: campeão de atletismo Viktor Solianov morre aos 29 anos no front de batalha",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-guerra-ucrania-atletismo-viktor-solianov-morre-29-anos.html"
+        },
         {
           "title": "Leão XIV: que a paz e a serenidade reinem em todas as famílias do mundo",
           "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-que-a-paz-e-a-serenidade-reinem-em-todas-as-familias.html"
@@ -14,10 +18,6 @@
         {
           "title": "Papa no Angelus: fazer do amor em família um ninho acolhedor para Jesus",
           "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-domingo-sagrada-familia-2026.html"
-        },
-        {
-          "title": "Hebdomada Papae, o boletim em latim do Vatican News",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-boletim-em-latim-do-vatican-news-27-12-2026.html"
         }
       ]
     },
