@@ -5,8 +5,12 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-26T21:59:11.186307+00:00",
+      "updated_at": "2026-12-27T08:57:42.420115+00:00",
       "items": [
+        {
+          "title": "“O Natal além da Praça – uma viagem pelos presépios e árvores de Natal do Vaticano”",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-praca-viagem-presepios-arvores-vaticano-documentario.html"
+        },
         {
           "title": "Kulbokas: encerrada a trégua na Ucrânia, mísseis atingem Kiev. No Natal, a visita Zaporizhzhia",
           "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/nuncio-ucrania-fim-tregua-natal-visita-zaporizhzhia.html"
@@ -14,10 +18,6 @@
         {
           "title": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
           "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-telegrama-morte-cardeal-justin-rigali.html"
-        },
-        {
-          "title": "Leão XIV: que Santo Estêvão dê coragem e perseverança aos cristãos perseguidos",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-angelus-santo-estevao-cristaos-perseguidos.html"
         }
       ]
     },
