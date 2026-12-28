@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-27T22:25:12.223633+00:00",
+      "updated_at": "2026-12-28T19:11:29.195308+00:00",
       "items": [
         {
-          "title": "Ucrânia: campeão de atletismo Viktor Solianov morre aos 29 anos no front de batalha",
-          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-guerra-ucrania-atletismo-viktor-solianov-morre-29-anos.html"
+          "title": "A “JMJ” do Chade. O bispo Bani: os jovens, um recurso para construir a paz e a justiça",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/chade-forum-nacional-jovens-bispos.html"
         },
         {
-          "title": "Leão XIV: que a paz e a serenidade reinem em todas as famílias do mundo",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-que-a-paz-e-a-serenidade-reinem-em-todas-as-familias.html"
+          "title": "Ucrânia: bombardeio russo atinge novamente histórica igreja de Kherson",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-bombardeio-russo-igreja-kherson.html"
         },
         {
-          "title": "Papa no Angelus: fazer do amor em família um ninho acolhedor para Jesus",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-domingo-sagrada-familia-2026.html"
+          "title": "A noite de explosões em Havana e o temor de uma escalada",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-estados-unidos-trump-eua-ataque-dezembro-havana-guerra.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-26T11:02:59.267173+00:00",
+      "updated_at": "2026-12-28T19:11:33.071463+00:00",
       "items": [
+        {
+          "title": "Comissões Especiais da CNBB fortalecem a comunhão e a missão eclesial",
+          "link": "https://www.cnbb.org.br/comissoes-especiais-da-cnbb-fortalecem-a-comunhao-e-a-missao-eclesial/"
+        },
+        {
+          "title": "Comissões Especiais promovem iniciativas de fortalecimento da presença da Igreja na defesa, no cuidado e na promoção da vida humana em sua integridade",
+          "link": "https://www.cnbb.org.br/retrospectiva-2026-comissoes-especiais-vida-integral/"
+        },
         {
           "title": "Comissão para o Laicato amplia iniciativas de formação e participação dos cristãos leigos na missão da Igreja em 2026",
           "link": "https://www.cnbb.org.br/comissao-para-o-laicato-amplia-iniciativas-de-formacao-e-participacao-dos-cristaos-leigos-e-leigas-na-missao-da-igreja-em-2026/"
-        },
-        {
-          "title": "Formação, mobilização e cuidado com as famílias pautam atuação da Comissão para a Vida e a Família em 2026",
-          "link": "https://www.cnbb.org.br/formacao-mobilizacao-e-cuidado-com-as-familias-pautam-atuacao-da-comissao-para-a-vida-e-a-familia-em-2026/"
-        },
-        {
-          "title": "“Eu vos anuncio uma grande alegria”: conheça a mensagem da CNBB para o Natal do Senhor",
-          "link": "https://www.cnbb.org.br/eu-vos-anuncio-uma-grande-alegria-conheca-a-mensagem-da-cnbb-para-o-natal-do-senhor/"
         }
       ]
     },
