@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-29T21:17:57.419593+00:00",
+      "updated_at": "2026-12-30T11:57:59.133604+00:00",
       "items": [
         {
-          "title": "Cuba e Estados Unidos: o empenho da Santa Sé em prol do diálogo",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cuba-estados-unidos-america-trump-papa-vaticano-francisco-leao.html"
+          "title": "México: faleceu o cardeal Arizmendi Esquivel",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/morte-cardeal-esquivel.html"
         },
         {
-          "title": "Lusofonias – Paz, com a inspiração da Mãe",
-          "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-papa-leao-dia-mundial-paz-conflitos-solidariedade.html"
+          "title": "PUCRS oferece formação 100% online para atuar na justiça eclesiástica e na pastoral familiar",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pucrs-formacao-online-justica-eclesiastica-pastoral-familiar.html"
         },
         {
-          "title": "EUA-Cuba, Guterres: abster-se de qualquer nova ação militar",
-          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/eua-cuba-ataque-onu-guterres-abter-se-qualquer-acao-militar.html"
+          "title": "Apelo do Papa: Cuba e EUA dialoguem pelo bem do povo cubano",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-cuba-eua-audiencia-geral-30-dezembro.html"
         }
       ]
     },
@@ -25,19 +25,19 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-29T12:44:04.925841+00:00",
+      "updated_at": "2026-12-30T11:57:58.718586+00:00",
       "items": [
         {
-          "title": "Mensagem do Papa Leão XIV para o Dia Mundial da Paz: que a política desarme a tecnologia para servir à paz",
-          "link": "https://www.cnbb.org.br/mensagem-do-papa-leao-xiv-para-o-dia-mundial-da-paz-que-a-politica-desarme-a-tecnologia-para-servir-a-paz/"
+          "title": "Em 2026, CNBB promoveu 20 eventos e encontros com temas importantes para animação da vida da Igreja no Brasil",
+          "link": "https://www.cnbb.org.br/em-2026-cnbb-promoveu-20-eventos-e-encontros-com-temas-importantes-para-animacao-da-vida-da-igreja-no-brasil/"
         },
         {
-          "title": "CNBB manifesta, em Nota, solidariedade aos bispos e ao povo cubanos e aponta o diálogo como caminho para a Paz",
-          "link": "https://www.cnbb.org.br/cnbb-manifesta-em-nota-solidariedade-aos-bispos-cubanos-e-reafirma/"
+          "title": "Comissão para a Comunicação fortalece a formação e a articulação da comunicação na Igreja no Brasil",
+          "link": "https://www.cnbb.org.br/comissao-para-a-comunicacao-fortalece-a-formacao-e-a-articulacao-da-comunicacao-na-igreja-no-brasil/"
         },
         {
-          "title": "Formação ecumênica e promoção da unidade cristã marcam a atuação da Comissão para o Ecumenismo em 2026",
-          "link": "https://www.cnbb.org.br/formacao-ecumenica-e-promocao-da-unidade-crista-marcam-a-atuacao-da-comissao-para-o-ecumenismo-em-2026/"
+          "title": "Encontros nacionais e fundo para Patrimônio Cultural marcam atuação da Comissão para a Cultura e a Educação em 2026",
+          "link": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-cultura-e-a-educacao/"
         }
       ]
     },
