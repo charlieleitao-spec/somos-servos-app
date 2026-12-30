@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2026-12-30T11:57:59.133604+00:00",
+      "updated_at": "2026-12-30T19:40:35.062834+00:00",
       "items": [
         {
-          "title": "México: faleceu o cardeal Arizmendi Esquivel",
-          "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/morte-cardeal-esquivel.html"
+          "title": "No Afeganistão, mais de 2,6 milhões de meninas privadas do direito à educação",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/afeganistao-mais-2-6-milhoes-meninas-privadas-direito-educacao.html"
         },
         {
-          "title": "PUCRS oferece formação 100% online para atuar na justiça eclesiástica e na pastoral familiar",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pucrs-formacao-online-justica-eclesiastica-pastoral-familiar.html"
+          "title": "Papa: cardeal Herranz, serviço à Igreja com estilo silencioso e abnegação generosa",
+          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-missa-exequias-cardeal-julian-herranz-casado-servico-igreja.html"
         },
         {
-          "title": "Apelo do Papa: Cuba e EUA dialoguem pelo bem do povo cubano",
-          "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-cuba-eua-audiencia-geral-30-dezembro.html"
+          "title": "Fides: 21 missionários assassinados em 2026",
+          "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/missionarios-igreja-religiao-liberdade-fe-mundo-evangelizacao.html"
         }
       ]
     },
@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-30T11:57:58.718586+00:00",
+      "updated_at": "2026-12-30T19:40:32.181317+00:00",
       "items": [
+        {
+          "title": "Te Deum: Igreja encerra o ano civil com louvor, gratidão e esperança",
+          "link": "https://www.cnbb.org.br/te-deum-igreja-encerra-o-ano-civil-com-louvor-gratidao-e-esperanca/"
+        },
         {
           "title": "Em 2026, CNBB promoveu 20 eventos e encontros com temas importantes para animação da vida da Igreja no Brasil",
           "link": "https://www.cnbb.org.br/em-2026-cnbb-promoveu-20-eventos-e-encontros-com-temas-importantes-para-animacao-da-vida-da-igreja-no-brasil/"
@@ -34,10 +38,6 @@
         {
           "title": "Comissão para a Comunicação fortalece a formação e a articulação da comunicação na Igreja no Brasil",
           "link": "https://www.cnbb.org.br/comissao-para-a-comunicacao-fortalece-a-formacao-e-a-articulacao-da-comunicacao-na-igreja-no-brasil/"
-        },
-        {
-          "title": "Encontros nacionais e fundo para Patrimônio Cultural marcam atuação da Comissão para a Cultura e a Educação em 2026",
-          "link": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-cultura-e-a-educacao/"
         }
       ]
     },
