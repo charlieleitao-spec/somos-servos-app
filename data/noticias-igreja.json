@@ -25,8 +25,12 @@
       "name": "CNBB",
       "page": "https://www.cnbb.org.br/ultimas-noticias/",
       "feed": "https://www.cnbb.org.br/feed/",
-      "updated_at": "2026-12-30T19:40:32.181317+00:00",
+      "updated_at": "2026-12-31T01:06:40.140216+00:00",
       "items": [
+        {
+          "title": "Em Mensagem de Fim de Ano, CNBB deseja a paz fundada na dignidade humana, na justiça e na reconciliação",
+          "link": "https://www.cnbb.org.br/em-mensagem-de-fim-de-ano-cnbb-deseja-a-paz-fundada-na-dignidade-humana-na-justica-e-na-reconciliacao/"
+        },
         {
           "title": "Te Deum: Igreja encerra o ano civil com louvor, gratidão e esperança",
           "link": "https://www.cnbb.org.br/te-deum-igreja-encerra-o-ano-civil-com-louvor-gratidao-e-esperanca/"
@@ -34,10 +38,6 @@
         {
           "title": "Em 2026, CNBB promoveu 20 eventos e encontros com temas importantes para animação da vida da Igreja no Brasil",
           "link": "https://www.cnbb.org.br/em-2026-cnbb-promoveu-20-eventos-e-encontros-com-temas-importantes-para-animacao-da-vida-da-igreja-no-brasil/"
-        },
-        {
-          "title": "Comissão para a Comunicação fortalece a formação e a articulação da comunicação na Igreja no Brasil",
-          "link": "https://www.cnbb.org.br/comissao-para-a-comunicacao-fortalece-a-formacao-e-a-articulacao-da-comunicacao-na-igreja-no-brasil/"
         }
       ]
     },
