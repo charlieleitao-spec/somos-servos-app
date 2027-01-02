@@ -5,19 +5,19 @@
       "name": "Vatican News",
       "page": "https://www.vaticannews.va/pt.html",
       "feed": "https://www.vaticannews.va/pt.rss.xml",
-      "updated_at": "2027-01-01T16:46:54.800077+00:00",
+      "updated_at": "2027-01-02T15:26:37.755281+00:00",
       "items": [
         {
-          "title": "Moçambique. Reitor da UCM condena massacre de Manlia e solidariza-se com vítimas",
-          "link": "https://www.vaticannews.va/pt/africa/news/2027-01/mocambique-ucm-terrorismo-deslocados-internos-solidariedade.html"
+          "title": "EUA e Israel voltam a atacar o Irã, retaliações em todo o Golfo",
+          "link": "https://www.vaticannews.va/pt/mundo/news/2027-01/estados-unidos-israel-ira-golfo-guerra-trump-eisenkot-riade.html"
         },
         {
-          "title": "Portugal. Taizé: Porto abre as portas aos jovens da Europa",
-          "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/igreja-portugal-taize-jovens-ecumenismo-paz-solidariedade.html"
+          "title": "Na Capela Sistina, um concerto em homenagem ao Papa Leão XIV",
+          "link": "https://www.vaticannews.va/pt/vaticano/news/2027-01/capela-sistina-coro-concerto-natal-papa-leao-xiv-musica-sacra.html"
         },
         {
-          "title": "Começo trágico de ano em Gaza: 14 mortos em ataques israelenses",
-          "link": "https://www.vaticannews.va/pt/mundo/news/2027-01/gaza-israel-criancas-guerra-tregua-ajudas-direitos-humanos.html"
+          "title": "Santiago de Compostela, tem início o Ano Santo. O Papa: um tempo de graça para todos",
+          "link": "https://www.vaticannews.va/pt/papa/news/2027-01/santiago-de-compostela-mensagem-papa-leao-jubileu-porta-santa.html"
         }
       ]
     },
